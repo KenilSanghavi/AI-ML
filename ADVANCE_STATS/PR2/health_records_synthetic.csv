@@ -1,0 +1,1201 @@
+record_id,age_group,age,weight,gender,region,smoking_status,exercise_frequency,bmi,blood_pressure,diabetes,hypertension,cholesterol_level,glucose_level,visit_date
+HR-00001,46-60,51,64.0,Male,North,Non-Smoker,Weekly,22.9,139.0,False,True,252.7,99.9,2025-12-28
+HR-00002,26-35,30,85.6,Male,East,Non-Smoker,Never,30.77,104.2,False,True,144.3,102.6,2025-05-02
+HR-00003,46-60,57,89.2,Male,North,Non-Smoker,Weekly,28.32,117.7,False,True,187.8,88.9,2024-08-01
+HR-00004,46-60,60,63.4,Male,East,Smoker,Rarely,21.24,138.4,True,True,185.7,96.1,2025-04-16
+HR-00005,18-25,18,58.1,Female,South,Non-Smoker,Rarely,26.34,130.6,False,False,142.3,63.1,2024-10-14
+HR-00006,26-35,26,53.8,Male,South,Former Smoker,Rarely,16.34,112.6,False,True,151.9,75.6,2025-09-19
+HR-00007,46-60,48,86.0,Male,East,Smoker,Weekly,26.76,137.1,False,False,221.3,55.0,2025-01-06
+HR-00008,36-45,41,83.0,Male,West,Non-Smoker,Weekly,24.69,132.6,False,True,168.0,64.4,2024-08-17
+HR-00009,46-60,46,68.8,Male,South,Smoker,Rarely,26.73,126.0,False,True,259.9,89.2,2025-05-18
+HR-00010,26-35,33,51.8,Male,West,Former Smoker,Weekly,16.77,103.7,False,False,188.1,120.7,2025-07-01
+HR-00011,46-60,59,56.0,Female,South,Non-Smoker,Rarely,19.5,137.6,False,False,165.1,60.4,2024-09-29
+HR-00012,46-60,58,73.6,Male,North,Smoker,Daily,27.6,142.3,True,True,194.4,78.0,2025-07-02
+HR-00013,46-60,47,76.8,Female,North,Former Smoker,Weekly,26.74,140.9,False,False,163.1,98.7,2024-06-19
+HR-00014,60+,63,47.4,Female,North,Non-Smoker,Rarely,17.14,134.7,False,False,218.4,119.8,2024-06-23
+HR-00015,46-60,53,67.1,Male,East,Former Smoker,Weekly,22.13,114.0,False,True,143.6,95.4,2025-08-26
+HR-00016,26-35,33,88.0,Male,East,Non-Smoker,Daily,25.6,131.7,False,False,138.9,101.5,2025-03-29
+HR-00017,46-60,52,68.2,Male,South,Smoker,Weekly,19.27,127.2,False,False,184.2,82.9,2024-01-26
+HR-00018,26-35,32,86.3,Female,South,Smoker,Weekly,31.85,119.5,False,False,206.9,87.2,2025-05-07
+HR-00019,46-60,59,79.5,Male,West,Non-Smoker,Rarely,25.17,129.6,False,False,227.9,98.3,2024-08-11
+HR-00020,36-45,45,57.0,Female,East,Non-Smoker,Daily,26.89,119.5,False,False,222.9,83.3,2024-07-19
+HR-00021,36-45,43,66.2,Female,North,Non-Smoker,Daily,25.89,138.7,False,False,197.8,105.2,2024-11-05
+HR-00022,36-45,36,67.4,Female,North,Non-Smoker,Weekly,26.36,106.0,False,False,176.1,64.0,2024-11-25
+HR-00023,60+,64,65.8,Female,South,Non-Smoker,Never,22.77,121.3,False,True,218.8,111.0,2025-10-13
+HR-00024,36-45,44,58.2,Other,South,Non-Smoker,Weekly,19.46,119.7,False,True,151.6,87.1,2024-11-14
+HR-00025,36-45,40,92.5,Male,West,Non-Smoker,Never,28.01,148.0,False,True,129.3,90.6,2024-08-04
+HR-00026,36-45,41,62.8,Male,East,Non-Smoker,Never,22.63,138.2,False,False,193.9,60.9,2025-07-18
+HR-00027,46-60,54,84.0,Male,West,Non-Smoker,Weekly,26.06,110.5,False,True,161.9,79.7,2025-01-31
+HR-00028,46-60,51,65.5,Female,East,Former Smoker,Rarely,27.61,149.0,False,False,186.3,117.5,2024-01-01
+HR-00029,46-60,52,70.5,Female,South,Non-Smoker,Rarely,27.43,149.3,False,False,192.1,93.7,2025-04-06
+HR-00030,46-60,52,77.6,Female,East,Non-Smoker,Weekly,30.39,118.1,False,True,195.7,105.0,2024-12-31
+HR-00031,60+,78,66.8,Male,East,Non-Smoker,Weekly,21.73,106.7,False,False,232.0,84.1,2025-02-23
+HR-00032,36-45,40,76.2,Female,East,Non-Smoker,Rarely,27.48,125.8,False,True,204.3,93.2,2024-05-14
+HR-00033,36-45,38,44.6,Female,North,Smoker,Rarely,16.04,134.2,False,False,197.2,57.7,2024-12-15
+HR-00034,26-35,34,74.0,Female,East,Non-Smoker,Rarely,25.78,143.9,False,True,164.7,91.8,2025-04-17
+HR-00035,46-60,55,46.6,Female,South,Non-Smoker,Never,18.43,116.7,True,False,193.8,95.0,2025-05-09
+HR-00036,60+,63,69.4,Male,West,Former Smoker,Weekly,24.22,157.4,False,True,179.3,102.6,2025-05-11
+HR-00037,36-45,44,80.1,Male,West,Smoker,Rarely,29.19,100.4,False,True,190.1,81.3,2025-12-29
+HR-00038,26-35,33,81.0,Female,East,Smoker,Never,26.82,118.6,False,False,261.8,85.0,2024-12-31
+HR-00039,26-35,34,53.1,Male,West,Former Smoker,Weekly,16.85,112.9,False,True,182.2,89.8,2024-11-09
+HR-00040,46-60,56,57.3,Male,East,Former Smoker,Daily,18.97,143.7,False,True,204.0,85.9,2025-01-30
+HR-00041,46-60,57,63.2,Male,North,Non-Smoker,Weekly,21.85,147.6,False,False,172.3,88.0,2024-08-28
+HR-00042,46-60,54,73.3,Male,East,Non-Smoker,Rarely,23.65,142.9,False,True,218.7,126.2,2024-08-17
+HR-00043,36-45,36,44.5,Female,West,Non-Smoker,Weekly,17.36,101.9,False,True,199.7,65.7,2025-05-18
+HR-00044,46-60,49,70.3,Female,North,Non-Smoker,Rarely,27.09,141.5,False,False,208.3,114.3,2024-08-16
+HR-00045,46-60,48,74.1,Male,North,Non-Smoker,Daily,24.48,135.0,False,False,192.2,73.3,2025-06-30
+HR-00046,46-60,49,67.1,Male,South,Non-Smoker,Weekly,20.69,105.0,False,False,215.8,100.4,2025-06-27
+HR-00047,46-60,59,78.0,Male,West,Smoker,Rarely,30.29,109.4,True,True,241.0,114.3,2025-11-26
+HR-00048,46-60,49,73.2,Female,East,Smoker,Daily,28.46,144.5,False,True,206.8,88.7,2024-04-06
+HR-00049,46-60,56,69.8,Female,West,Smoker,Never,27.68,131.2,False,True,200.2,78.0,2024-09-22
+HR-00050,46-60,47,47.0,Female,West,Non-Smoker,Daily,18.17,107.8,False,False,210.6,55.0,2025-07-17
+HR-00051,46-60,50,77.2,Male,East,Non-Smoker,Never,26.56,127.7,False,False,162.2,85.2,2024-11-09
+HR-00052,46-60,55,59.8,Male,East,Non-Smoker,Weekly,19.52,133.4,False,False,170.6,98.7,2025-04-23
+HR-00053,18-25,24,65.5,Male,South,Non-Smoker,Never,18.65,114.1,False,False,169.1,61.3,2025-06-20
+HR-00054,36-45,41,75.3,Female,North,Former Smoker,Rarely,29.83,108.3,False,False,132.9,98.1,2025-10-07
+HR-00055,36-45,39,86.3,Male,South,Former Smoker,Daily,27.84,151.0,False,False,203.5,68.6,2024-06-14
+HR-00056,36-45,36,68.5,Female,East,Former Smoker,Daily,24.8,136.6,False,False,151.4,85.7,2024-07-08
+HR-00057,36-45,42,76.3,Female,North,Former Smoker,Daily,26.34,122.6,False,False,169.1,73.6,2024-12-09
+HR-00058,60+,68,55.4,Male,North,Former Smoker,Rarely,15.9,128.3,False,False,193.2,88.6,2025-01-04
+HR-00059,26-35,33,71.5,Male,North,Non-Smoker,Rarely,23.61,126.3,False,False,177.6,79.0,2025-10-22
+HR-00060,60+,61,71.2,Male,East,Non-Smoker,Weekly,20.48,117.0,False,False,185.0,72.4,2024-01-29
+HR-00061,18-25,21,81.9,Male,West,Non-Smoker,Weekly,25.48,121.8,False,False,166.8,74.7,2024-06-28
+HR-00062,36-45,41,63.0,Male,West,Non-Smoker,Rarely,20.31,105.9,False,True,180.0,70.5,2025-10-28
+HR-00063,46-60,48,67.5,Female,South,Non-Smoker,Weekly,22.69,126.5,False,True,173.7,68.7,2025-03-24
+HR-00064,46-60,55,83.9,Male,East,Non-Smoker,Rarely,29.16,118.7,False,True,169.1,118.3,2025-05-08
+HR-00065,46-60,57,70.3,Male,West,Former Smoker,Weekly,23.09,116.9,False,True,222.3,88.0,2024-07-01
+HR-00066,46-60,58,58.3,Female,East,Non-Smoker,Rarely,22.34,152.8,False,False,133.8,56.2,2025-03-30
+HR-00067,36-45,41,105.1,Female,South,Former Smoker,Never,38.11,133.8,False,True,175.9,94.5,2024-09-26
+HR-00068,36-45,39,56.3,Male,South,Smoker,Weekly,19.09,124.4,False,False,179.2,100.1,2025-06-18
+HR-00069,46-60,59,70.9,Female,East,Smoker,Daily,31.19,110.6,False,True,217.1,90.3,2024-03-07
+HR-00070,36-45,43,73.9,Female,South,Smoker,Daily,27.01,120.0,False,False,154.2,119.5,2024-07-26
+HR-00071,26-35,27,71.1,Female,West,Non-Smoker,Weekly,32.28,129.9,False,False,158.6,80.2,2025-04-15
+HR-00072,26-35,29,65.8,Female,West,Smoker,Weekly,26.07,123.8,False,False,183.0,97.4,2025-03-16
+HR-00073,26-35,32,71.2,Male,North,Non-Smoker,Never,24.84,93.9,False,False,205.8,106.1,2025-09-05
+HR-00074,46-60,53,68.1,Female,East,Former Smoker,Rarely,25.06,133.5,False,False,198.8,102.7,2025-08-07
+HR-00075,46-60,48,57.0,Male,South,Non-Smoker,Weekly,16.7,128.9,False,False,153.1,61.4,2024-01-11
+HR-00076,46-60,56,97.1,Female,East,Non-Smoker,Rarely,38.21,156.0,False,True,177.8,93.7,2024-03-06
+HR-00077,36-45,40,66.8,Female,South,Smoker,Weekly,23.68,116.1,False,False,217.8,109.6,2024-09-15
+HR-00078,46-60,48,77.5,Male,South,Smoker,Rarely,26.16,100.2,False,False,164.6,81.0,2025-11-30
+HR-00079,46-60,55,67.2,Male,South,Non-Smoker,Daily,23.95,118.1,False,False,188.5,111.0,2024-12-14
+HR-00080,36-45,41,65.3,Female,North,Smoker,Rarely,24.79,111.4,False,True,193.4,83.8,2025-10-13
+HR-00081,46-60,53,70.5,Female,West,Non-Smoker,Never,25.99,140.9,False,False,178.6,98.4,2024-02-13
+HR-00082,36-45,36,50.3,Male,North,Smoker,Rarely,18.7,85.0,False,False,265.9,59.7,2025-12-04
+HR-00083,36-45,41,67.6,Female,South,Non-Smoker,Rarely,24.09,119.4,False,False,170.1,80.1,2024-02-14
+HR-00084,36-45,40,64.5,Female,North,Non-Smoker,Weekly,22.19,142.3,False,False,193.6,73.2,2025-08-13
+HR-00085,26-35,28,82.0,Female,North,Non-Smoker,Rarely,32.97,124.8,False,False,151.7,99.7,2025-10-02
+HR-00086,46-60,53,56.6,Male,South,Non-Smoker,Weekly,17.79,138.5,False,False,204.2,89.0,2024-08-02
+HR-00087,36-45,39,62.4,Male,West,Non-Smoker,Rarely,19.89,100.8,False,False,204.7,93.2,2024-08-07
+HR-00088,46-60,46,59.3,Female,West,Non-Smoker,Daily,22.89,105.9,False,True,168.4,82.3,2025-02-28
+HR-00089,46-60,53,88.3,Male,South,Non-Smoker,Weekly,33.78,154.3,False,False,187.9,88.4,2025-06-11
+HR-00090,46-60,53,60.5,Female,East,Non-Smoker,Weekly,20.73,129.8,False,False,164.4,93.6,2024-03-28
+HR-00091,46-60,56,78.1,Male,West,Non-Smoker,Daily,26.45,134.2,False,False,159.4,79.9,2024-06-21
+HR-00092,36-45,45,81.6,Female,North,Non-Smoker,Rarely,31.95,116.7,False,True,213.3,118.2,2025-07-04
+HR-00093,36-45,40,67.6,Male,West,Smoker,Rarely,24.93,126.6,False,False,177.5,89.0,2025-08-12
+HR-00094,36-45,45,58.5,Male,North,Former Smoker,Never,19.31,109.4,False,True,116.7,81.0,2024-04-22
+HR-00095,18-25,21,50.8,Female,North,Non-Smoker,Daily,18.19,129.1,False,False,218.1,86.1,2025-10-11
+HR-00096,18-25,24,82.8,Female,South,Former Smoker,Never,35.56,159.9,False,False,148.1,96.0,2025-09-24
+HR-00097,26-35,26,52.6,Female,North,Non-Smoker,Daily,20.29,123.2,False,False,165.0,55.0,2025-09-25
+HR-00098,26-35,31,73.0,Female,West,Non-Smoker,Weekly,27.97,114.9,False,True,221.1,73.4,2024-06-24
+HR-00099,46-60,52,72.2,Female,West,Smoker,Rarely,26.09,98.1,True,True,196.8,113.8,2025-05-03
+HR-00100,26-35,32,73.0,Female,South,Smoker,Daily,29.38,102.5,False,True,183.2,94.7,2024-04-27
+HR-00101,36-45,40,75.1,Male,West,Former Smoker,Daily,23.31,144.6,False,False,146.6,60.7,2024-05-23
+HR-00102,60+,65,61.2,Female,West,Non-Smoker,Daily,25.66,122.8,False,False,151.5,105.2,2024-02-21
+HR-00103,36-45,41,57.8,Female,West,Smoker,Weekly,22.15,119.4,False,False,189.0,78.8,2024-12-25
+HR-00104,46-60,57,80.0,Male,West,Non-Smoker,Rarely,24.56,140.8,False,False,202.2,80.8,2025-06-03
+HR-00105,26-35,32,60.9,Male,East,Non-Smoker,Daily,18.08,137.5,False,False,184.4,61.9,2024-05-25
+HR-00106,36-45,43,40.0,Female,North,Non-Smoker,Daily,14.5,118.2,False,True,169.5,97.9,2024-05-15
+HR-00107,26-35,32,76.2,Male,West,Former Smoker,Rarely,23.98,116.2,False,False,176.4,55.0,2024-07-21
+HR-00108,36-45,41,57.1,Female,East,Non-Smoker,Weekly,21.81,124.9,False,False,130.2,73.8,2024-05-24
+HR-00109,46-60,59,77.3,Other,West,Smoker,Rarely,26.83,126.2,True,False,218.2,100.7,2025-08-31
+HR-00110,18-25,20,88.7,Female,West,Smoker,Never,35.6,115.3,False,False,184.5,123.0,2024-05-03
+HR-00111,46-60,53,71.2,Male,North,Smoker,Rarely,21.82,134.4,True,False,256.7,101.0,2024-07-22
+HR-00112,46-60,50,87.5,Male,South,Smoker,Never,31.92,135.8,False,True,199.7,86.9,2024-08-11
+HR-00113,36-45,37,70.9,Male,North,Former Smoker,Weekly,23.75,151.1,False,False,152.7,114.8,2024-05-27
+HR-00114,18-25,24,86.5,Male,North,Non-Smoker,Rarely,28.67,126.4,False,False,169.2,67.1,2025-11-18
+HR-00115,46-60,47,57.5,Female,West,Non-Smoker,Weekly,23.31,142.3,False,False,176.4,95.9,2024-06-02
+HR-00116,36-45,38,69.1,Female,West,Non-Smoker,Daily,26.58,111.5,False,False,191.9,100.4,2024-12-21
+HR-00117,46-60,49,78.6,Male,West,Non-Smoker,Rarely,27.44,137.3,False,False,187.6,81.3,2025-02-17
+HR-00118,46-60,46,67.8,Male,West,Non-Smoker,Daily,22.23,116.9,False,False,149.6,101.8,2024-07-09
+HR-00119,60+,70,91.8,Female,East,Non-Smoker,Never,36.66,149.5,False,True,154.7,103.6,2024-12-10
+HR-00120,36-45,42,64.5,Male,East,Non-Smoker,Rarely,17.85,131.2,False,False,189.7,96.0,2024-05-04
+HR-00121,26-35,31,98.2,Female,West,Non-Smoker,Never,36.33,128.4,False,True,213.9,69.0,2024-12-18
+HR-00122,46-60,49,95.9,Male,East,Non-Smoker,Weekly,30.9,163.7,False,True,189.1,105.6,2024-01-14
+HR-00123,46-60,49,73.9,Female,East,Former Smoker,Weekly,29.28,150.0,False,True,209.6,91.2,2024-11-16
+HR-00124,60+,66,79.2,Male,North,Non-Smoker,Rarely,24.13,151.1,False,False,226.3,117.5,2024-09-23
+HR-00125,46-60,59,86.0,Female,East,Former Smoker,Weekly,32.54,147.4,False,True,200.8,103.9,2024-09-12
+HR-00126,46-60,51,56.5,Male,West,Former Smoker,Weekly,19.71,150.0,False,True,165.3,110.0,2024-03-21
+HR-00127,60+,68,57.0,Female,East,Non-Smoker,Rarely,22.34,117.0,False,False,204.7,105.3,2025-12-30
+HR-00128,26-35,28,88.0,Male,South,Smoker,Never,29.26,140.5,False,True,219.0,89.8,2024-01-20
+HR-00129,36-45,36,72.2,Male,North,Non-Smoker,Rarely,23.24,109.8,False,False,193.2,101.4,2024-04-16
+HR-00130,26-35,32,65.7,Female,North,Smoker,Daily,23.59,113.9,True,False,208.8,100.7,2024-03-16
+HR-00131,36-45,40,69.5,Male,East,Non-Smoker,Weekly,22.98,131.5,False,False,168.0,96.9,2025-12-14
+HR-00132,18-25,25,40.0,Male,East,Non-Smoker,Rarely,14.75,129.4,False,False,165.6,55.0,2024-08-20
+HR-00133,46-60,56,69.0,Male,West,Non-Smoker,Daily,21.52,115.2,False,True,188.1,75.5,2024-11-10
+HR-00134,36-45,43,60.7,Male,West,Non-Smoker,Weekly,20.14,117.3,False,False,181.5,110.4,2025-07-02
+HR-00135,18-25,24,78.5,Male,South,Former Smoker,Weekly,23.66,119.2,False,False,203.3,63.5,2024-02-06
+HR-00136,26-35,31,80.3,Female,West,Smoker,Daily,30.53,122.2,False,False,121.4,109.2,2024-02-18
+HR-00137,46-60,51,77.6,Male,East,Smoker,Weekly,29.3,143.4,False,False,201.0,110.9,2024-05-13
+HR-00138,46-60,59,76.4,Female,South,Former Smoker,Daily,28.88,180.1,False,False,191.1,88.5,2025-05-10
+HR-00139,60+,76,55.8,Female,West,Smoker,Rarely,23.13,144.9,False,False,178.0,66.0,2025-12-15
+HR-00140,60+,85,81.9,Male,North,Non-Smoker,Daily,26.7,135.6,False,True,229.1,96.7,2025-03-28
+HR-00141,46-60,52,78.4,Female,East,Former Smoker,Rarely,27.86,115.1,False,True,168.5,133.0,2025-09-28
+HR-00142,26-35,31,83.3,Female,West,Non-Smoker,Weekly,33.07,121.8,False,False,165.2,82.1,2025-10-05
+HR-00143,18-25,18,97.2,Female,East,Non-Smoker,Never,39.86,112.1,False,True,218.5,86.6,2024-07-20
+HR-00144,46-60,50,50.3,Male,West,Non-Smoker,Daily,18.08,131.8,False,True,215.8,69.8,2024-05-14
+HR-00145,26-35,34,64.0,Male,North,Former Smoker,Weekly,22.44,127.3,False,True,193.2,107.2,2024-04-26
+HR-00146,36-45,40,60.5,Male,East,Non-Smoker,Weekly,19.09,116.1,False,False,191.7,80.7,2025-08-02
+HR-00147,36-45,37,71.1,Female,West,Non-Smoker,Weekly,28.06,151.6,False,False,174.4,82.7,2025-05-03
+HR-00148,36-45,44,70.0,Other,East,Non-Smoker,Weekly,27.19,118.7,False,True,239.6,118.6,2025-09-23
+HR-00149,60+,62,69.2,Female,West,Non-Smoker,Rarely,24.1,132.5,False,True,217.8,106.6,2025-01-05
+HR-00150,46-60,48,87.7,Male,South,Non-Smoker,Never,26.98,138.1,False,False,165.2,79.9,2025-12-13
+HR-00151,36-45,44,56.7,Female,East,Smoker,Weekly,18.34,135.0,False,True,156.4,64.5,2025-10-14
+HR-00152,26-35,30,55.7,Male,South,Former Smoker,Daily,18.64,134.3,False,False,190.4,101.1,2025-08-13
+HR-00153,18-25,21,54.8,Female,West,Non-Smoker,Rarely,26.79,123.9,False,True,167.1,87.5,2025-08-09
+HR-00154,36-45,39,65.0,Male,North,Non-Smoker,Rarely,21.7,136.8,False,True,140.3,60.9,2024-03-31
+HR-00155,36-45,45,55.3,Female,South,Non-Smoker,Weekly,22.43,117.4,False,True,196.3,59.5,2025-06-27
+HR-00156,60+,73,72.8,Female,North,Non-Smoker,Rarely,28.38,153.0,False,True,194.9,85.5,2025-11-22
+HR-00157,46-60,48,68.4,Male,East,Non-Smoker,Weekly,21.19,138.4,False,True,201.1,68.4,2024-08-01
+HR-00158,60+,61,62.5,Male,North,Smoker,Rarely,18.39,150.2,False,False,219.0,55.6,2025-08-17
+HR-00159,36-45,39,79.8,Female,South,Smoker,Weekly,30.69,106.4,False,True,175.3,78.0,2024-09-12
+HR-00160,26-35,28,67.2,Male,West,Non-Smoker,Weekly,20.65,106.1,False,False,190.9,67.3,2024-06-03
+HR-00161,26-35,32,81.2,Female,South,Non-Smoker,Weekly,31.4,136.2,False,False,161.9,87.5,2025-06-17
+HR-00162,26-35,35,66.5,Female,North,Non-Smoker,Rarely,24.23,88.4,False,False,165.6,117.5,2024-04-30
+HR-00163,60+,78,73.7,Female,North,Non-Smoker,Daily,31.18,151.1,False,False,190.8,104.4,2024-12-17
+HR-00164,26-35,34,61.9,Male,North,Former Smoker,Rarely,21.11,134.5,False,False,208.8,82.3,2025-11-14
+HR-00165,46-60,59,71.6,Male,West,Smoker,Rarely,23.14,124.8,False,True,197.5,103.5,2024-04-24
+HR-00166,26-35,32,77.0,Male,East,Former Smoker,Rarely,27.75,117.9,False,True,214.2,87.5,2024-04-23
+HR-00167,46-60,60,66.9,Female,West,Former Smoker,Daily,25.78,120.2,False,False,243.9,104.7,2025-11-19
+HR-00168,46-60,52,77.1,Male,North,Smoker,Weekly,24.2,123.2,False,True,180.1,98.6,2025-07-21
+HR-00169,36-45,44,60.1,Male,South,Former Smoker,Weekly,18.52,117.1,False,False,101.8,87.5,2024-12-02
+HR-00170,36-45,45,79.1,Male,North,Non-Smoker,Rarely,28.33,120.4,False,False,213.5,143.1,2024-10-22
+HR-00171,36-45,36,67.0,Female,South,Non-Smoker,Never,24.28,113.7,False,False,168.8,104.6,2025-12-04
+HR-00172,46-60,53,81.2,Male,East,Non-Smoker,Weekly,28.0,128.9,False,True,165.2,79.7,2025-06-12
+HR-00173,36-45,39,75.0,Female,West,Non-Smoker,Never,32.33,125.3,False,True,163.9,104.7,2025-10-25
+HR-00174,26-35,28,86.2,Female,South,Non-Smoker,Daily,34.01,149.6,False,False,161.6,83.5,2024-03-08
+HR-00175,26-35,27,54.0,Female,West,Non-Smoker,Weekly,21.06,112.6,False,False,208.9,90.6,2025-01-22
+HR-00176,46-60,49,52.8,Female,East,Smoker,Daily,23.47,132.8,False,False,203.3,68.8,2025-06-13
+HR-00177,60+,70,65.6,Female,South,Smoker,Rarely,23.32,129.5,False,False,248.4,79.5,2024-01-27
+HR-00178,46-60,48,53.7,Female,West,Non-Smoker,Daily,22.55,119.7,False,False,200.0,96.7,2025-01-08
+HR-00179,36-45,44,53.3,Male,South,Non-Smoker,Weekly,19.08,101.6,False,False,174.9,103.0,2024-02-10
+HR-00180,46-60,50,78.1,Female,North,Smoker,Rarely,25.56,109.4,False,True,188.6,103.2,2025-10-19
+HR-00181,60+,66,72.5,Female,West,Non-Smoker,Weekly,28.22,122.3,False,True,213.6,116.7,2025-05-12
+HR-00182,46-60,49,64.7,Female,West,Non-Smoker,Daily,23.75,130.8,False,False,209.8,98.8,2024-05-17
+HR-00183,36-45,40,64.8,Female,North,Non-Smoker,Daily,27.53,140.7,False,False,208.9,96.6,2025-01-15
+HR-00184,60+,63,65.0,Female,West,Non-Smoker,Weekly,23.48,110.9,False,True,188.6,87.8,2024-03-20
+HR-00185,46-60,52,90.6,Female,West,Non-Smoker,Weekly,36.08,129.3,False,True,193.7,120.1,2025-08-09
+HR-00186,60+,69,64.1,Male,West,Smoker,Weekly,20.57,117.3,False,True,228.2,112.5,2024-05-23
+HR-00187,46-60,49,54.6,Male,South,Smoker,Rarely,18.94,122.4,False,True,188.1,86.3,2025-03-19
+HR-00188,26-35,28,77.5,Male,East,Smoker,Weekly,24.43,134.0,False,False,153.4,84.9,2024-02-27
+HR-00189,18-25,25,65.0,Male,East,Non-Smoker,Rarely,20.28,110.6,False,True,148.7,108.6,2024-04-25
+HR-00190,60+,71,97.6,Male,East,Smoker,Weekly,34.32,142.9,True,False,206.4,109.8,2025-12-16
+HR-00191,60+,72,66.9,Male,East,Smoker,Weekly,23.01,156.6,False,False,232.3,99.8,2024-10-08
+HR-00192,36-45,43,79.9,Male,East,Non-Smoker,Daily,31.84,136.3,False,False,218.2,107.4,2024-03-30
+HR-00193,36-45,40,82.4,Female,East,Smoker,Weekly,35.32,121.1,False,False,155.0,100.2,2025-05-25
+HR-00194,60+,68,66.5,Male,East,Non-Smoker,Daily,23.34,138.3,False,False,182.5,83.8,2024-05-26
+HR-00195,26-35,29,59.2,Female,East,Non-Smoker,Weekly,24.66,109.8,False,False,163.8,93.8,2025-03-06
+HR-00196,26-35,33,82.5,Female,North,Non-Smoker,Never,31.42,131.4,False,False,198.7,95.0,2025-08-14
+HR-00197,46-60,56,78.2,Male,North,Non-Smoker,Rarely,26.94,139.8,False,True,176.6,129.2,2025-05-13
+HR-00198,36-45,40,52.5,Male,West,Non-Smoker,Weekly,19.18,104.4,False,True,169.0,98.3,2024-06-29
+HR-00199,46-60,46,56.6,Male,West,Non-Smoker,Rarely,18.43,126.5,False,True,145.4,75.8,2024-06-21
+HR-00200,36-45,44,40.0,Female,East,Non-Smoker,Rarely,13.44,119.1,False,True,197.1,92.5,2024-06-11
+HR-00201,46-60,51,77.9,Male,North,Former Smoker,Rarely,24.91,137.0,False,False,183.6,99.5,2025-04-06
+HR-00202,60+,67,69.5,Female,West,Non-Smoker,Weekly,27.43,148.8,False,False,180.2,124.0,2025-05-05
+HR-00203,46-60,47,68.3,Female,North,Non-Smoker,Weekly,25.61,134.8,False,True,178.3,84.9,2025-01-15
+HR-00204,46-60,56,51.0,Female,South,Non-Smoker,Weekly,20.83,125.8,False,False,223.0,94.7,2024-10-18
+HR-00205,18-25,18,53.6,Male,South,Former Smoker,Daily,18.29,124.6,False,False,138.6,75.7,2024-02-15
+HR-00206,36-45,45,64.3,Male,North,Non-Smoker,Weekly,21.93,114.4,False,True,160.7,90.3,2025-09-01
+HR-00207,26-35,33,65.5,Male,West,Former Smoker,Never,21.5,103.3,False,False,211.5,70.2,2025-04-26
+HR-00208,26-35,28,74.4,Male,East,Non-Smoker,Never,21.97,85.0,True,False,175.3,94.1,2025-04-10
+HR-00209,26-35,33,75.6,Male,South,Non-Smoker,Daily,23.4,120.6,False,False,195.2,94.4,2024-03-16
+HR-00210,36-45,41,96.8,Female,East,Non-Smoker,Weekly,37.02,121.7,False,False,192.9,125.8,2024-07-29
+HR-00211,46-60,60,71.6,Female,North,Non-Smoker,Weekly,24.02,138.4,False,True,193.0,95.8,2024-08-09
+HR-00212,26-35,26,81.1,Female,South,Smoker,Weekly,28.11,95.6,False,True,174.1,83.1,2025-03-12
+HR-00213,46-60,46,60.2,Female,East,Former Smoker,Weekly,24.13,119.0,False,True,208.2,105.4,2025-07-28
+HR-00214,36-45,39,49.2,Male,South,Non-Smoker,Daily,15.19,125.6,False,False,212.9,66.9,2025-09-24
+HR-00215,36-45,41,65.3,Female,West,Former Smoker,Rarely,23.92,111.8,False,False,212.0,108.7,2025-01-16
+HR-00216,60+,61,57.7,Female,North,Non-Smoker,Never,27.17,140.7,True,True,161.5,118.0,2024-09-23
+HR-00217,46-60,54,71.3,Female,North,Non-Smoker,Rarely,24.72,123.8,False,False,226.6,116.3,2024-10-24
+HR-00218,60+,66,63.2,Female,East,Non-Smoker,Rarely,24.51,135.6,False,False,187.9,104.7,2025-06-21
+HR-00219,36-45,44,46.4,Male,West,Non-Smoker,Weekly,15.62,129.6,False,True,162.5,74.1,2024-08-20
+HR-00220,36-45,36,89.8,Male,South,Smoker,Weekly,29.73,138.7,False,False,185.7,96.7,2024-10-30
+HR-00221,36-45,43,63.3,Male,North,Non-Smoker,Daily,22.18,126.3,False,True,206.2,95.4,2025-07-27
+HR-00222,46-60,50,50.9,Male,West,Non-Smoker,Rarely,16.03,114.0,False,False,202.6,75.1,2025-01-31
+HR-00223,46-60,49,81.3,Female,South,Non-Smoker,Daily,31.87,127.0,False,False,179.7,123.6,2024-12-07
+HR-00224,26-35,30,59.5,Male,North,Non-Smoker,Rarely,19.38,126.3,False,True,198.0,92.0,2025-06-19
+HR-00225,46-60,47,83.3,Female,East,Non-Smoker,Weekly,30.18,117.9,False,False,189.5,83.4,2024-07-29
+HR-00226,46-60,49,61.7,Female,South,Smoker,Weekly,22.19,125.3,False,True,182.8,122.8,2024-02-14
+HR-00227,60+,84,68.2,Male,West,Non-Smoker,Weekly,24.23,138.4,False,True,189.8,105.1,2025-07-29
+HR-00228,60+,74,82.6,Male,South,Non-Smoker,Never,32.87,142.6,False,False,214.6,90.9,2024-11-28
+HR-00229,26-35,33,75.7,Female,East,Non-Smoker,Daily,30.38,112.2,False,False,174.1,80.5,2024-08-25
+HR-00230,36-45,42,78.9,Female,East,Non-Smoker,Daily,32.84,106.4,False,False,143.8,125.2,2024-03-10
+HR-00231,18-25,24,66.4,Male,North,Non-Smoker,Daily,21.7,123.6,False,False,194.3,113.8,2025-11-07
+HR-00232,36-45,37,75.4,Male,South,Smoker,Rarely,24.17,136.2,False,True,177.6,106.4,2025-06-13
+HR-00233,46-60,51,84.7,Female,North,Former Smoker,Never,34.55,111.9,False,True,232.7,126.8,2024-07-19
+HR-00234,60+,64,74.7,Male,East,Non-Smoker,Weekly,27.24,141.5,False,False,157.3,121.3,2025-03-19
+HR-00235,26-35,35,72.1,Female,West,Former Smoker,Never,26.26,138.0,True,False,172.7,100.3,2024-12-04
+HR-00236,36-45,36,51.6,Male,West,Non-Smoker,Weekly,14.96,125.9,False,False,158.8,84.9,2024-08-26
+HR-00237,18-25,18,74.0,Male,South,Smoker,Rarely,21.38,108.7,False,False,151.4,89.8,2024-08-15
+HR-00238,36-45,44,70.4,Female,South,Smoker,Daily,25.35,115.0,False,True,182.0,105.1,2024-02-25
+HR-00239,26-35,30,63.2,Female,East,Smoker,Weekly,24.13,121.7,False,False,236.1,74.5,2025-12-12
+HR-00240,36-45,38,84.5,Female,East,Smoker,Rarely,33.25,132.3,True,False,195.7,111.6,2025-11-06
+HR-00241,26-35,33,51.4,Male,West,Non-Smoker,Weekly,16.04,118.7,False,False,154.3,104.3,2025-09-27
+HR-00242,36-45,45,89.7,Other,North,Non-Smoker,Weekly,34.62,130.4,False,True,133.0,99.1,2024-08-17
+HR-00243,18-25,20,66.7,Male,North,Non-Smoker,Rarely,21.08,100.7,False,False,119.8,75.6,2025-12-28
+HR-00244,18-25,24,76.3,Male,South,Non-Smoker,Never,26.53,125.0,True,False,155.6,96.0,2024-07-20
+HR-00245,60+,78,69.2,Male,South,Smoker,Weekly,23.18,146.4,False,True,200.0,89.5,2025-08-24
+HR-00246,26-35,27,47.8,Male,South,Non-Smoker,Rarely,15.59,117.3,False,False,166.3,55.0,2024-03-14
+HR-00247,26-35,30,66.5,Female,West,Non-Smoker,Rarely,26.37,123.3,False,False,110.9,109.0,2024-08-14
+HR-00248,60+,74,77.5,Male,North,Non-Smoker,Weekly,24.61,161.2,False,False,200.5,93.2,2025-02-25
+HR-00249,60+,85,87.9,Female,West,Non-Smoker,Never,28.99,138.3,False,True,239.0,109.1,2025-12-07
+HR-00250,26-35,28,65.6,Male,East,Smoker,Weekly,24.21,136.5,False,True,230.6,76.2,2024-07-12
+HR-00251,36-45,40,43.1,Other,East,Smoker,Rarely,15.23,110.4,False,True,140.0,102.5,2024-11-11
+HR-00252,46-60,51,52.2,Male,East,Non-Smoker,Daily,14.25,138.5,False,False,165.7,97.6,2025-09-07
+HR-00253,60+,72,97.9,Female,North,Non-Smoker,Weekly,38.28,162.1,False,True,177.9,110.5,2024-12-10
+HR-00254,26-35,31,55.2,Male,East,Non-Smoker,Weekly,20.35,115.2,False,False,179.2,63.4,2025-05-13
+HR-00255,36-45,42,86.8,Male,North,Non-Smoker,Weekly,30.53,150.8,False,True,148.1,91.6,2024-11-01
+HR-00256,46-60,58,60.4,Female,East,Smoker,Rarely,24.31,138.6,False,True,251.8,105.4,2024-01-03
+HR-00257,46-60,53,73.8,Female,East,Non-Smoker,Never,24.06,118.9,True,True,190.7,97.2,2024-07-25
+HR-00258,36-45,40,76.9,Female,East,Non-Smoker,Daily,29.42,122.9,False,False,177.6,97.5,2025-02-16
+HR-00259,36-45,44,60.0,Male,South,Non-Smoker,Weekly,20.03,139.0,False,False,228.2,90.6,2024-01-15
+HR-00260,18-25,25,86.7,Female,South,Former Smoker,Weekly,37.42,137.9,False,False,170.8,112.5,2024-06-18
+HR-00261,36-45,42,70.5,Female,South,Smoker,Weekly,25.72,112.8,False,False,205.5,91.7,2025-11-26
+HR-00262,36-45,42,75.2,Female,North,Non-Smoker,Weekly,24.13,123.9,False,True,161.3,98.4,2024-01-12
+HR-00263,46-60,49,67.3,Male,East,Non-Smoker,Rarely,25.3,131.9,False,True,148.5,77.3,2024-06-29
+HR-00264,36-45,38,77.1,Female,North,Non-Smoker,Rarely,30.05,120.7,False,False,162.6,139.2,2025-03-28
+HR-00265,46-60,53,89.9,Female,South,Former Smoker,Daily,38.0,168.6,False,True,250.7,103.8,2025-02-15
+HR-00266,60+,61,70.3,Female,East,Non-Smoker,Weekly,24.46,136.9,False,False,212.4,100.2,2024-05-29
+HR-00267,46-60,48,91.1,Male,North,Non-Smoker,Rarely,29.14,130.2,False,True,193.9,107.4,2024-02-13
+HR-00268,46-60,51,63.4,Male,West,Former Smoker,Weekly,21.76,143.7,False,True,160.8,84.0,2025-10-18
+HR-00269,46-60,47,79.4,Female,South,Smoker,Daily,33.76,128.4,False,True,223.1,102.5,2025-02-06
+HR-00270,46-60,46,76.0,Female,North,Non-Smoker,Weekly,25.42,141.2,False,False,146.9,93.2,2025-02-22
+HR-00271,26-35,35,56.0,Female,East,Non-Smoker,Weekly,19.35,98.5,False,False,133.9,68.1,2024-02-12
+HR-00272,46-60,51,73.3,Male,East,Non-Smoker,Weekly,23.28,123.1,False,True,172.5,100.0,2024-06-01
+HR-00273,36-45,45,70.1,Male,East,Non-Smoker,Rarely,20.59,138.7,False,False,239.0,59.9,2024-02-23
+HR-00274,60+,77,63.6,Female,West,Non-Smoker,Weekly,21.31,159.3,False,True,258.2,128.1,2025-12-15
+HR-00275,60+,70,77.3,Male,South,Former Smoker,Rarely,26.7,128.8,True,True,187.9,115.3,2025-07-15
+HR-00276,46-60,52,72.6,Male,West,Former Smoker,Weekly,23.68,118.1,False,False,169.9,104.1,2025-02-02
+HR-00277,26-35,35,72.9,Female,South,Non-Smoker,Never,32.56,134.8,False,False,131.8,68.0,2025-05-12
+HR-00278,26-35,29,67.3,Female,East,Non-Smoker,Daily,27.12,113.8,False,False,176.0,76.5,2024-04-30
+HR-00279,60+,64,71.2,Female,North,Non-Smoker,Daily,30.89,135.2,False,False,201.1,128.1,2025-12-22
+HR-00280,46-60,50,66.2,Male,East,Non-Smoker,Weekly,23.72,140.2,False,False,209.6,163.3,2025-01-12
+HR-00281,46-60,53,72.6,Male,South,Smoker,Weekly,23.87,123.1,False,False,226.9,114.1,2025-01-12
+HR-00282,18-25,20,59.3,Female,East,Non-Smoker,Weekly,23.34,90.5,False,False,162.5,100.9,2025-12-01
+HR-00283,46-60,60,103.7,Male,West,Non-Smoker,Rarely,31.81,120.6,False,True,209.6,113.1,2024-03-11
+HR-00284,46-60,53,54.0,Male,West,Non-Smoker,Weekly,17.3,126.7,False,False,169.8,72.5,2024-11-05
+HR-00285,26-35,29,61.1,Male,West,Non-Smoker,Daily,19.44,93.4,False,False,188.9,98.8,2024-03-05
+HR-00286,36-45,39,63.2,Female,North,Non-Smoker,Weekly,20.54,118.6,False,True,166.1,67.3,2024-11-06
+HR-00287,46-60,50,95.1,Female,North,Smoker,Rarely,37.35,118.2,False,False,212.4,86.4,2024-07-14
+HR-00288,46-60,47,54.4,Female,West,Smoker,Rarely,20.06,146.9,False,False,208.1,66.3,2024-12-02
+HR-00289,36-45,42,74.8,Female,South,Non-Smoker,Rarely,32.77,158.6,False,True,184.2,116.4,2025-05-27
+HR-00290,36-45,44,72.9,Male,North,Former Smoker,Weekly,24.72,113.1,False,False,205.8,91.0,2024-07-23
+HR-00291,36-45,42,73.6,Male,South,Non-Smoker,Rarely,21.33,127.5,False,True,138.3,89.5,2024-02-07
+HR-00292,46-60,48,85.2,Male,West,Former Smoker,Rarely,25.33,116.4,False,False,156.4,93.5,2024-04-28
+HR-00293,60+,68,87.3,Male,South,Non-Smoker,Weekly,27.44,134.4,False,True,191.6,82.9,2025-06-06
+HR-00294,18-25,18,61.3,Male,North,Non-Smoker,Weekly,19.66,136.6,False,False,126.3,67.4,2025-02-26
+HR-00295,36-45,42,72.0,Male,East,Former Smoker,Rarely,23.94,119.5,False,False,170.9,80.0,2025-12-15
+HR-00296,46-60,49,48.1,Male,North,Non-Smoker,Weekly,17.63,121.4,False,True,176.4,62.1,2025-10-14
+HR-00297,46-60,50,71.8,Female,South,Non-Smoker,Rarely,24.95,117.3,False,True,224.2,85.4,2024-04-27
+HR-00298,36-45,40,59.9,Female,North,Non-Smoker,Weekly,24.39,139.9,False,False,185.0,72.0,2025-06-21
+HR-00299,18-25,20,64.8,Male,East,Non-Smoker,Weekly,21.0,85.0,False,False,196.8,90.7,2024-03-06
+HR-00300,46-60,51,50.5,Male,South,Non-Smoker,Daily,16.07,119.3,False,True,196.6,96.2,2024-03-11
+HR-00301,60+,72,78.1,Female,West,Non-Smoker,Rarely,28.88,140.3,False,True,186.8,82.7,2025-08-02
+HR-00302,18-25,23,52.0,Female,South,Former Smoker,Never,20.63,107.2,False,False,173.7,76.3,2024-10-19
+HR-00303,46-60,59,73.5,Female,North,Non-Smoker,Daily,27.87,146.1,False,False,213.8,131.3,2025-12-29
+HR-00304,36-45,41,54.8,Male,North,Non-Smoker,Weekly,16.16,136.5,False,False,215.1,65.4,2024-01-04
+HR-00305,36-45,45,59.8,Female,North,Non-Smoker,Daily,22.31,107.6,False,False,180.5,97.0,2025-01-01
+HR-00306,26-35,30,82.1,Male,South,Smoker,Daily,27.98,150.0,False,False,140.4,93.0,2024-08-12
+HR-00307,36-45,41,81.6,Male,North,Non-Smoker,Never,27.18,108.5,False,False,133.6,112.2,2025-12-20
+HR-00308,60+,66,86.3,Male,South,Non-Smoker,Weekly,28.74,155.1,False,False,188.8,107.8,2025-05-03
+HR-00309,46-60,55,89.9,Male,West,Non-Smoker,Weekly,29.62,136.1,False,False,125.3,93.1,2025-07-17
+HR-00310,60+,72,64.0,Male,West,Smoker,Weekly,20.35,129.7,False,False,264.1,96.9,2024-07-30
+HR-00311,60+,64,95.3,Male,East,Smoker,Never,25.91,130.6,False,True,225.3,100.6,2025-10-14
+HR-00312,46-60,53,53.4,Female,West,Non-Smoker,Weekly,22.23,128.8,False,True,171.7,90.5,2025-09-05
+HR-00313,60+,72,82.2,Male,West,Smoker,Rarely,25.76,141.9,True,False,182.7,79.0,2025-07-26
+HR-00314,46-60,53,65.0,Male,East,Non-Smoker,Weekly,24.72,118.7,False,True,218.2,115.8,2024-12-14
+HR-00315,46-60,58,60.4,Male,West,Non-Smoker,Daily,20.75,127.5,False,False,161.5,110.1,2025-11-04
+HR-00316,36-45,42,77.0,Male,North,Non-Smoker,Rarely,23.1,115.1,False,False,153.8,71.9,2025-05-03
+HR-00317,46-60,47,81.6,Male,West,Non-Smoker,Daily,26.09,113.1,False,True,164.1,89.2,2024-02-17
+HR-00318,36-45,36,79.9,Male,South,Non-Smoker,Rarely,38.92,120.7,False,True,181.6,100.6,2025-10-07
+HR-00319,60+,61,74.5,Male,East,Non-Smoker,Weekly,23.32,118.3,False,False,212.0,75.9,2024-01-16
+HR-00320,26-35,28,69.5,Female,West,Non-Smoker,Rarely,29.96,117.6,False,False,206.6,60.9,2025-05-13
+HR-00321,46-60,58,77.9,Female,South,Non-Smoker,Rarely,30.29,141.4,False,False,222.0,90.6,2024-07-01
+HR-00322,36-45,43,73.4,Female,North,Non-Smoker,Rarely,27.48,129.5,False,False,183.0,88.5,2025-10-17
+HR-00323,60+,64,78.8,Female,South,Smoker,Daily,27.76,162.6,False,True,237.2,76.7,2025-06-16
+HR-00324,46-60,57,73.9,Female,South,Smoker,Rarely,31.14,107.1,False,True,185.3,105.6,2025-08-12
+HR-00325,60+,73,88.5,Other,West,Non-Smoker,Never,32.58,149.5,False,True,151.5,128.7,2025-05-25
+HR-00326,46-60,57,51.9,Female,West,Non-Smoker,Weekly,19.76,129.7,False,False,173.3,105.0,2025-02-17
+HR-00327,18-25,22,65.7,Female,East,Non-Smoker,Weekly,24.29,128.0,False,False,146.7,82.7,2025-09-22
+HR-00328,36-45,45,53.4,Female,West,Non-Smoker,Rarely,21.29,134.7,False,False,166.6,57.4,2024-08-04
+HR-00329,26-35,28,71.3,Female,South,Non-Smoker,Daily,24.18,117.7,False,False,146.3,98.8,2025-01-20
+HR-00330,36-45,38,88.9,Male,South,Non-Smoker,Rarely,28.02,128.4,False,False,166.8,96.1,2024-08-05
+HR-00331,60+,69,67.2,Male,West,Smoker,Rarely,22.95,126.7,True,True,229.2,104.8,2024-03-23
+HR-00332,46-60,56,72.8,Male,East,Smoker,Daily,28.11,141.8,False,True,251.4,132.0,2025-09-30
+HR-00333,36-45,36,78.0,Male,East,Non-Smoker,Weekly,24.39,98.9,False,True,130.1,75.2,2024-12-28
+HR-00334,26-35,31,43.5,Female,South,Non-Smoker,Rarely,16.66,127.1,False,False,139.1,55.0,2024-02-09
+HR-00335,46-60,46,63.9,Male,East,Former Smoker,Weekly,19.3,124.4,False,False,162.7,69.0,2025-08-25
+HR-00336,26-35,28,77.3,Female,West,Non-Smoker,Never,27.92,115.6,False,False,194.6,98.8,2025-11-18
+HR-00337,36-45,36,40.0,Female,South,Former Smoker,Daily,15.64,115.5,False,False,172.7,80.5,2025-04-28
+HR-00338,46-60,51,59.0,Female,North,Non-Smoker,Weekly,28.7,129.9,False,False,167.9,77.6,2024-08-26
+HR-00339,60+,63,85.4,Male,North,Non-Smoker,Rarely,32.19,155.8,False,True,216.0,81.4,2025-09-19
+HR-00340,46-60,55,83.2,Male,North,Non-Smoker,Weekly,27.39,175.0,False,True,217.5,92.0,2025-06-23
+HR-00341,18-25,18,71.3,Female,South,Non-Smoker,Rarely,24.48,131.7,False,False,166.2,62.7,2024-07-26
+HR-00342,46-60,51,81.3,Female,East,Former Smoker,Daily,26.48,123.4,True,False,165.3,104.8,2024-08-28
+HR-00343,46-60,47,72.8,Other,West,Non-Smoker,Weekly,27.79,138.0,False,True,193.1,89.1,2025-12-22
+HR-00344,46-60,52,77.5,Female,North,Former Smoker,Daily,33.13,143.6,False,False,182.3,92.5,2025-11-26
+HR-00345,60+,70,69.2,Female,West,Non-Smoker,Rarely,27.36,127.2,False,False,193.8,89.6,2025-05-08
+HR-00346,18-25,18,68.1,Male,East,Former Smoker,Rarely,22.83,98.5,False,False,152.4,86.6,2024-01-27
+HR-00347,36-45,37,61.5,Male,North,Former Smoker,Rarely,23.9,122.7,False,True,204.9,89.7,2024-06-16
+HR-00348,46-60,55,91.4,Male,South,Non-Smoker,Never,31.0,145.4,False,False,197.7,105.3,2024-09-14
+HR-00349,18-25,22,85.5,Female,South,Non-Smoker,Rarely,27.08,98.0,False,False,198.3,90.9,2025-01-26
+HR-00350,60+,68,89.3,Female,West,Smoker,Rarely,32.67,132.0,True,False,248.6,106.3,2025-09-25
+HR-00351,46-60,52,65.9,Male,West,Non-Smoker,Weekly,21.13,135.7,False,True,201.7,73.0,2025-09-11
+HR-00352,46-60,59,65.2,Female,West,Former Smoker,Never,27.89,135.5,False,True,179.2,87.4,2024-07-19
+HR-00353,36-45,37,84.4,Male,East,Non-Smoker,Rarely,28.47,144.4,False,True,208.2,87.1,2024-03-20
+HR-00354,46-60,58,83.1,Male,South,Non-Smoker,Never,26.82,115.6,True,False,205.7,133.5,2024-07-20
+HR-00355,60+,62,76.0,Male,South,Non-Smoker,Weekly,23.19,164.2,False,True,268.2,72.8,2024-06-20
+HR-00356,46-60,49,62.9,Male,West,Smoker,Weekly,20.93,106.9,False,False,207.5,82.4,2025-10-18
+HR-00357,46-60,50,75.7,Female,North,Former Smoker,Rarely,30.37,106.1,False,False,207.0,101.4,2024-01-11
+HR-00358,46-60,50,57.6,Male,South,Non-Smoker,Weekly,19.31,125.7,False,True,195.6,82.9,2025-08-29
+HR-00359,26-35,33,76.2,Female,North,Smoker,Weekly,33.01,112.1,False,False,185.7,115.6,2025-04-24
+HR-00360,36-45,44,91.4,Female,South,Former Smoker,Never,31.78,130.3,False,False,176.4,94.1,2024-03-18
+HR-00361,36-45,44,89.5,Male,South,Non-Smoker,Weekly,30.91,129.3,False,True,191.8,94.5,2025-05-15
+HR-00362,46-60,52,79.3,Male,North,Non-Smoker,Weekly,25.41,128.1,False,True,203.4,108.9,2025-02-27
+HR-00363,60+,61,55.3,Female,South,Smoker,Weekly,21.46,121.3,False,True,239.0,124.4,2024-01-03
+HR-00364,26-35,30,70.6,Male,West,Smoker,Weekly,23.89,126.2,False,True,195.1,110.8,2024-06-12
+HR-00365,36-45,44,95.6,Female,East,Non-Smoker,Rarely,40.55,131.5,False,True,170.6,106.3,2024-09-11
+HR-00366,60+,68,67.3,Male,West,Smoker,Never,23.18,150.5,True,False,202.0,96.7,2024-06-06
+HR-00367,26-35,35,73.1,Female,West,Non-Smoker,Never,30.08,123.7,False,False,140.7,95.7,2025-02-26
+HR-00368,26-35,34,85.6,Female,West,Former Smoker,Rarely,34.05,115.3,False,True,223.6,101.3,2025-03-25
+HR-00369,46-60,49,77.9,Male,South,Former Smoker,Rarely,25.25,107.3,False,False,171.7,79.6,2024-05-03
+HR-00370,46-60,59,101.4,Male,West,Smoker,Weekly,31.33,134.6,False,True,232.4,119.3,2024-03-31
+HR-00371,46-60,46,61.3,Female,West,Non-Smoker,Rarely,27.23,112.6,False,False,192.6,98.7,2025-04-23
+HR-00372,60+,66,60.6,Male,West,Non-Smoker,Weekly,17.29,114.5,False,False,206.4,90.0,2024-12-08
+HR-00373,46-60,59,86.4,Male,South,Non-Smoker,Daily,29.42,142.6,False,False,190.1,79.8,2024-07-12
+HR-00374,46-60,59,62.3,Male,North,Non-Smoker,Never,22.12,108.6,False,True,171.3,94.8,2024-07-05
+HR-00375,46-60,54,73.7,Male,East,Smoker,Never,26.42,150.4,True,False,175.0,64.6,2024-01-29
+HR-00376,60+,81,73.5,Female,West,Non-Smoker,Weekly,27.63,146.1,False,True,256.0,96.2,2025-09-15
+HR-00377,36-45,43,82.2,Female,West,Non-Smoker,Rarely,31.66,129.7,False,False,186.1,89.4,2025-09-06
+HR-00378,18-25,18,74.1,Male,East,Non-Smoker,Weekly,21.99,101.0,False,False,198.2,86.2,2025-02-08
+HR-00379,60+,70,78.5,Female,North,Non-Smoker,Weekly,30.0,150.6,False,True,239.3,137.3,2024-09-12
+HR-00380,36-45,39,64.5,Male,South,Non-Smoker,Weekly,22.91,123.7,False,False,168.8,98.3,2024-06-06
+HR-00381,46-60,48,84.9,Male,East,Smoker,Daily,24.37,119.4,False,True,210.1,117.4,2024-08-12
+HR-00382,60+,66,120.8,Female,East,Smoker,Weekly,47.57,151.3,False,True,211.2,133.5,2025-11-07
+HR-00383,18-25,22,75.5,Other,South,Non-Smoker,Weekly,32.55,100.1,False,False,136.9,112.7,2024-03-05
+HR-00384,26-35,27,69.0,Male,South,Former Smoker,Weekly,20.38,96.1,False,False,167.4,113.9,2025-08-23
+HR-00385,18-25,22,51.7,Male,North,Former Smoker,Weekly,16.19,98.4,False,False,185.8,64.0,2024-08-10
+HR-00386,26-35,34,66.0,Female,South,Non-Smoker,Never,27.12,128.5,False,False,163.1,77.9,2024-07-12
+HR-00387,46-60,53,68.4,Female,East,Smoker,Rarely,25.85,131.2,True,False,192.4,107.2,2025-08-14
+HR-00388,46-60,54,69.7,Male,North,Non-Smoker,Never,23.76,144.2,False,False,185.2,93.9,2025-12-02
+HR-00389,46-60,50,70.4,Male,West,Non-Smoker,Daily,24.44,117.3,False,True,246.6,97.2,2025-12-24
+HR-00390,18-25,25,88.9,Female,North,Non-Smoker,Rarely,38.61,134.0,False,True,119.9,96.6,2024-07-14
+HR-00391,18-25,18,81.7,Male,East,Non-Smoker,Rarely,27.61,116.1,False,False,180.7,77.1,2025-03-07
+HR-00392,46-60,47,68.3,Male,South,Former Smoker,Weekly,20.63,113.6,False,False,178.5,116.1,2024-08-01
+HR-00393,36-45,39,54.8,Male,West,Former Smoker,Weekly,17.25,125.7,False,False,162.4,63.9,2024-05-21
+HR-00394,46-60,53,87.0,Male,West,Smoker,Weekly,28.69,132.0,False,False,193.7,110.5,2024-10-08
+HR-00395,46-60,57,70.9,Male,East,Non-Smoker,Weekly,25.39,124.5,False,True,210.7,105.5,2024-02-15
+HR-00396,46-60,48,49.6,Female,East,Non-Smoker,Weekly,17.73,125.3,False,False,206.5,59.0,2024-04-30
+HR-00397,46-60,57,80.0,Female,East,Former Smoker,Weekly,33.37,135.4,False,True,197.3,90.8,2025-03-10
+HR-00398,46-60,49,82.8,Female,East,Non-Smoker,Weekly,31.44,130.7,False,True,217.4,89.2,2025-05-16
+HR-00399,46-60,54,42.0,Other,North,Non-Smoker,Rarely,15.92,120.9,False,True,225.6,95.3,2024-07-16
+HR-00400,26-35,35,58.9,Male,South,Non-Smoker,Daily,20.77,104.0,False,True,200.6,78.9,2025-02-10
+HR-00401,36-45,43,68.4,Male,North,Non-Smoker,Weekly,21.11,125.4,False,True,167.7,86.4,2025-07-12
+HR-00402,46-60,49,79.3,Female,South,Non-Smoker,Rarely,31.82,122.4,False,False,200.7,76.1,2025-10-14
+HR-00403,46-60,58,65.4,Male,East,Non-Smoker,Daily,20.94,117.4,True,True,206.7,131.7,2025-02-18
+HR-00404,36-45,40,59.4,Female,North,Non-Smoker,Weekly,18.97,118.9,False,False,158.2,85.9,2024-06-24
+HR-00405,46-60,54,79.8,Female,North,Non-Smoker,Weekly,35.19,146.4,True,False,146.2,114.4,2025-06-04
+HR-00406,36-45,42,64.0,Male,West,Non-Smoker,Daily,21.56,126.7,False,False,125.7,78.8,2024-05-04
+HR-00407,36-45,44,76.4,Male,South,Non-Smoker,Weekly,25.25,120.3,False,False,185.6,81.4,2024-04-11
+HR-00408,46-60,58,58.2,Male,North,Non-Smoker,Daily,19.97,122.7,False,False,201.0,123.7,2024-09-18
+HR-00409,18-25,18,50.5,Male,East,Former Smoker,Weekly,15.38,119.1,False,False,133.6,55.0,2024-08-28
+HR-00410,26-35,27,81.9,Male,East,Non-Smoker,Never,26.05,89.3,False,False,201.8,93.0,2024-04-16
+HR-00411,18-25,24,75.5,Male,West,Smoker,Never,24.64,128.8,False,False,186.9,65.3,2024-02-08
+HR-00412,18-25,18,77.8,Female,West,Smoker,Weekly,33.67,96.5,False,True,216.5,86.7,2025-11-21
+HR-00413,36-45,36,62.5,Female,West,Non-Smoker,Weekly,24.24,104.9,False,False,188.8,78.2,2025-05-09
+HR-00414,46-60,57,61.9,Female,East,Smoker,Weekly,21.59,123.9,False,False,174.2,75.8,2025-06-07
+HR-00415,36-45,42,86.0,Male,South,Smoker,Rarely,28.05,156.1,False,False,207.1,95.5,2024-02-18
+HR-00416,46-60,49,52.2,Male,West,Non-Smoker,Rarely,16.98,146.5,False,True,205.6,55.0,2025-08-04
+HR-00417,60+,62,87.1,Male,South,Non-Smoker,Daily,33.16,148.3,False,True,180.0,100.9,2024-09-23
+HR-00418,60+,66,88.4,Male,South,Non-Smoker,Daily,30.51,143.9,False,True,157.5,103.1,2025-06-30
+HR-00419,36-45,45,80.3,Female,West,Former Smoker,Weekly,32.71,107.5,False,True,187.1,77.5,2024-12-23
+HR-00420,60+,66,69.3,Male,West,Smoker,Never,25.55,138.6,False,True,181.9,125.2,2024-06-26
+HR-00421,46-60,47,65.4,Male,South,Former Smoker,Never,25.92,121.7,False,False,216.9,84.0,2024-07-10
+HR-00422,26-35,33,66.0,Female,East,Former Smoker,Daily,23.48,111.0,False,False,165.0,83.3,2024-04-12
+HR-00423,36-45,37,53.5,Male,West,Non-Smoker,Rarely,15.87,121.1,False,False,227.3,70.5,2025-08-28
+HR-00424,18-25,24,55.9,Male,West,Smoker,Daily,18.41,108.9,False,False,123.1,77.9,2024-11-09
+HR-00425,26-35,33,76.3,Male,North,Non-Smoker,Rarely,25.9,134.2,False,False,180.2,112.1,2025-07-23
+HR-00426,36-45,41,82.3,Female,East,Smoker,Never,32.59,104.8,False,False,233.7,141.4,2025-08-28
+HR-00427,46-60,58,59.0,Female,North,Non-Smoker,Weekly,23.95,133.3,False,True,167.8,108.0,2024-05-01
+HR-00428,60+,72,81.4,Male,West,Non-Smoker,Daily,25.5,127.6,False,False,197.3,119.7,2024-08-29
+HR-00429,18-25,25,73.1,Female,North,Smoker,Rarely,28.3,115.5,False,True,172.0,119.2,2024-03-31
+HR-00430,46-60,52,89.0,Female,West,Smoker,Weekly,34.16,139.4,False,True,181.7,108.5,2024-01-07
+HR-00431,26-35,30,75.0,Female,North,Non-Smoker,Rarely,30.76,109.8,False,True,181.3,120.8,2025-12-21
+HR-00432,46-60,53,83.7,Male,South,Non-Smoker,Weekly,25.28,133.1,False,False,153.2,108.7,2025-04-26
+HR-00433,36-45,44,80.6,Male,North,Non-Smoker,Never,25.42,124.5,False,True,180.5,95.1,2024-11-25
+HR-00434,18-25,19,78.6,Female,West,Former Smoker,Weekly,29.05,110.2,False,False,181.8,95.0,2024-05-26
+HR-00435,46-60,60,56.4,Male,South,Non-Smoker,Daily,17.86,123.7,False,True,188.0,58.6,2025-03-07
+HR-00436,36-45,37,67.6,Female,East,Non-Smoker,Weekly,23.27,121.1,False,False,151.0,93.3,2025-01-31
+HR-00437,36-45,38,68.7,Female,North,Non-Smoker,Daily,22.25,113.0,False,False,208.5,61.3,2024-06-11
+HR-00438,26-35,30,65.3,Male,South,Non-Smoker,Weekly,24.42,120.9,True,False,194.9,59.8,2024-01-11
+HR-00439,36-45,36,74.2,Female,West,Non-Smoker,Rarely,25.19,120.2,False,False,149.2,93.3,2024-12-08
+HR-00440,46-60,52,78.5,Female,West,Non-Smoker,Daily,28.01,124.1,False,True,152.6,78.9,2025-01-06
+HR-00441,36-45,43,74.5,Female,North,Smoker,Daily,24.6,147.1,False,False,168.3,91.4,2025-08-05
+HR-00442,46-60,51,68.6,Male,South,Former Smoker,Daily,22.08,133.8,True,True,203.4,93.6,2024-10-14
+HR-00443,46-60,51,61.9,Female,South,Former Smoker,Daily,21.76,123.2,False,True,195.9,94.1,2024-03-11
+HR-00444,60+,66,90.7,Female,East,Non-Smoker,Never,32.54,142.3,True,True,220.0,91.4,2025-10-04
+HR-00445,36-45,41,78.7,Female,East,Non-Smoker,Never,30.53,115.5,False,True,172.5,112.4,2024-10-28
+HR-00446,18-25,24,55.3,Female,North,Smoker,Daily,21.13,110.8,False,False,156.7,80.7,2025-06-10
+HR-00447,60+,62,69.7,Female,West,Smoker,Rarely,27.36,131.7,False,False,233.0,107.6,2024-02-01
+HR-00448,36-45,41,48.6,Male,North,Non-Smoker,Rarely,16.3,104.8,False,False,166.2,61.9,2024-01-27
+HR-00449,60+,63,77.6,Male,South,Smoker,Never,24.97,140.0,False,False,213.2,94.9,2024-01-18
+HR-00450,46-60,52,68.5,Male,West,Smoker,Weekly,30.37,126.8,False,True,157.4,118.9,2025-07-30
+HR-00451,36-45,44,63.0,Female,East,Smoker,Weekly,29.75,125.0,False,False,179.6,113.7,2024-06-24
+HR-00452,46-60,51,89.7,Female,South,Smoker,Weekly,29.62,125.1,False,False,228.4,85.6,2025-07-31
+HR-00453,60+,75,59.7,Female,West,Non-Smoker,Rarely,23.2,177.5,False,True,183.7,90.4,2025-11-20
+HR-00454,60+,77,82.3,Male,South,Non-Smoker,Rarely,23.42,131.4,False,True,227.9,83.7,2025-04-29
+HR-00455,46-60,47,96.5,Female,East,Non-Smoker,Weekly,32.53,105.5,False,False,120.3,89.9,2025-12-20
+HR-00456,46-60,48,83.3,Female,North,Non-Smoker,Weekly,30.93,111.2,False,True,170.5,75.9,2025-11-09
+HR-00457,60+,62,71.7,Male,North,Former Smoker,Rarely,24.63,144.3,False,False,190.5,94.9,2025-06-11
+HR-00458,26-35,33,55.0,Female,South,Non-Smoker,Rarely,23.38,138.9,False,False,225.2,98.0,2025-08-09
+HR-00459,46-60,51,54.4,Female,East,Non-Smoker,Weekly,17.01,116.7,False,False,155.4,72.6,2025-03-16
+HR-00460,46-60,46,65.2,Female,West,Smoker,Rarely,22.66,143.2,False,True,215.7,88.9,2024-06-08
+HR-00461,46-60,51,62.5,Male,South,Smoker,Weekly,18.77,136.2,False,True,229.7,84.1,2024-03-16
+HR-00462,26-35,33,59.9,Female,West,Smoker,Weekly,20.26,117.3,False,False,168.2,101.9,2024-10-05
+HR-00463,18-25,22,63.3,Female,East,Non-Smoker,Weekly,26.76,115.4,False,False,158.8,77.1,2024-12-12
+HR-00464,18-25,18,65.5,Female,North,Former Smoker,Rarely,25.61,118.8,False,False,170.7,75.3,2024-09-12
+HR-00465,26-35,29,78.9,Female,East,Non-Smoker,Never,26.64,133.0,False,True,132.4,75.1,2024-03-15
+HR-00466,36-45,39,54.4,Other,East,Non-Smoker,Weekly,24.54,129.8,False,False,167.6,70.9,2025-01-03
+HR-00467,36-45,42,61.5,Male,South,Non-Smoker,Weekly,20.11,114.7,False,False,218.0,95.5,2024-12-29
+HR-00468,60+,75,71.7,Female,South,Smoker,Weekly,26.1,138.4,True,True,230.4,100.4,2025-11-27
+HR-00469,60+,63,69.8,Male,South,Smoker,Daily,20.81,158.5,False,True,203.6,94.5,2025-11-27
+HR-00470,26-35,32,90.5,Other,East,Non-Smoker,Weekly,39.72,133.4,False,False,179.0,125.8,2025-03-25
+HR-00471,46-60,51,73.5,Male,East,Non-Smoker,Daily,24.83,141.2,True,True,204.4,116.8,2025-09-12
+HR-00472,36-45,40,50.0,Male,South,Smoker,Weekly,18.78,128.9,False,False,214.6,56.5,2024-08-16
+HR-00473,36-45,42,74.7,Female,South,Smoker,Daily,29.58,132.3,True,True,178.7,107.5,2025-12-08
+HR-00474,46-60,49,77.0,Male,South,Non-Smoker,Weekly,26.54,131.4,False,False,229.8,99.2,2025-11-18
+HR-00475,46-60,55,69.7,Female,South,Former Smoker,Rarely,29.24,145.6,False,True,227.6,92.2,2024-04-01
+HR-00476,36-45,41,55.0,Male,South,Smoker,Weekly,15.82,130.1,False,True,212.6,87.3,2025-05-26
+HR-00477,60+,62,93.1,Female,South,Former Smoker,Rarely,39.16,145.8,False,False,171.7,83.2,2024-11-30
+HR-00478,26-35,29,60.2,Female,East,Former Smoker,Never,21.55,109.8,True,True,145.3,109.0,2024-07-13
+HR-00479,46-60,46,78.0,Male,North,Former Smoker,Rarely,27.36,134.2,False,False,175.8,104.1,2024-10-27
+HR-00480,60+,85,77.2,Female,East,Smoker,Weekly,32.76,147.6,True,True,224.0,98.0,2025-10-23
+HR-00481,46-60,49,77.7,Male,North,Non-Smoker,Weekly,23.48,124.3,False,True,137.3,82.2,2025-11-05
+HR-00482,60+,67,93.1,Female,South,Non-Smoker,Rarely,34.47,176.7,True,True,212.4,80.1,2024-09-08
+HR-00483,46-60,47,77.0,Female,West,Non-Smoker,Weekly,30.05,111.1,True,True,221.6,93.1,2024-12-03
+HR-00484,46-60,55,64.5,Female,West,Smoker,Daily,24.5,143.8,False,False,218.9,86.8,2025-01-11
+HR-00485,36-45,45,83.3,Male,East,Non-Smoker,Weekly,29.84,118.9,True,False,165.3,75.1,2025-06-19
+HR-00486,36-45,43,62.2,Male,East,Former Smoker,Weekly,19.91,125.5,False,True,160.7,99.8,2024-12-15
+HR-00487,26-35,34,70.6,Female,North,Non-Smoker,Weekly,27.65,157.7,False,True,185.5,113.7,2024-10-16
+HR-00488,46-60,52,55.3,Female,South,Non-Smoker,Rarely,23.12,116.8,False,True,184.5,92.2,2025-11-05
+HR-00489,26-35,33,56.2,Female,East,Non-Smoker,Daily,21.26,110.9,False,True,188.9,79.8,2024-09-29
+HR-00490,46-60,56,71.9,Male,West,Non-Smoker,Weekly,22.99,130.7,False,False,208.2,101.1,2024-07-12
+HR-00491,60+,62,76.5,Male,East,Non-Smoker,Rarely,26.24,124.3,False,False,225.9,98.6,2024-08-26
+HR-00492,46-60,51,50.3,Female,West,Non-Smoker,Weekly,20.73,139.1,False,True,156.5,71.5,2024-08-31
+HR-00493,36-45,42,75.6,Male,South,Smoker,Rarely,23.62,118.5,False,False,200.5,79.1,2025-02-09
+HR-00494,46-60,53,61.1,Male,North,Non-Smoker,Weekly,18.49,135.7,False,False,179.3,83.1,2025-04-26
+HR-00495,36-45,41,84.9,Female,North,Non-Smoker,Weekly,34.58,113.8,False,True,178.9,105.6,2024-04-08
+HR-00496,46-60,60,72.6,Male,East,Non-Smoker,Never,24.72,110.1,False,False,218.2,96.9,2025-10-09
+HR-00497,18-25,19,53.4,Female,East,Non-Smoker,Weekly,23.49,112.7,False,True,194.6,86.7,2024-07-04
+HR-00498,36-45,41,70.4,Male,South,Non-Smoker,Weekly,23.55,104.6,False,False,220.8,63.9,2024-03-24
+HR-00499,18-25,18,60.8,Female,West,Smoker,Never,23.84,135.2,False,True,190.6,94.5,2025-05-02
+HR-00500,18-25,24,82.7,Female,East,Smoker,Rarely,32.0,102.6,False,False,179.5,93.7,2024-06-02
+HR-00501,60+,66,72.5,Female,South,Non-Smoker,Rarely,31.47,126.3,False,False,190.8,149.0,2025-07-01
+HR-00502,46-60,59,69.9,Male,North,Non-Smoker,Daily,22.23,137.2,True,True,144.8,87.3,2025-11-23
+HR-00503,26-35,35,75.9,Female,East,Non-Smoker,Daily,29.95,118.4,False,False,215.3,100.2,2025-05-20
+HR-00504,18-25,23,55.3,Female,East,Non-Smoker,Rarely,21.81,96.7,False,False,160.9,130.7,2025-07-21
+HR-00505,18-25,18,51.3,Male,North,Former Smoker,Weekly,15.94,137.6,False,True,180.9,78.2,2024-12-27
+HR-00506,36-45,38,74.1,Male,South,Non-Smoker,Weekly,25.3,111.7,False,True,198.7,89.6,2024-09-09
+HR-00507,60+,82,61.2,Male,South,Former Smoker,Rarely,19.79,137.6,False,False,173.4,81.4,2025-03-23
+HR-00508,46-60,53,57.8,Female,East,Non-Smoker,Weekly,21.11,126.0,False,True,163.6,116.8,2024-09-18
+HR-00509,36-45,38,79.2,Female,North,Non-Smoker,Daily,32.4,137.8,False,True,223.0,78.5,2025-10-01
+HR-00510,46-60,53,77.3,Female,West,Non-Smoker,Daily,29.2,139.1,False,True,197.6,106.6,2024-12-08
+HR-00511,18-25,23,52.3,Female,South,Non-Smoker,Weekly,19.72,104.6,False,False,153.7,72.4,2024-12-30
+HR-00512,36-45,42,62.2,Female,South,Former Smoker,Rarely,21.4,120.0,False,False,178.8,84.7,2025-05-06
+HR-00513,46-60,47,64.4,Male,North,Non-Smoker,Never,21.02,123.2,False,False,216.0,64.8,2024-05-18
+HR-00514,36-45,45,91.3,Male,West,Former Smoker,Daily,30.66,140.3,False,False,210.4,121.3,2025-02-13
+HR-00515,46-60,58,82.4,Female,North,Former Smoker,Weekly,31.3,121.2,False,True,151.6,98.3,2025-07-04
+HR-00516,46-60,51,65.7,Male,West,Non-Smoker,Weekly,20.83,153.9,False,False,233.9,69.3,2025-07-20
+HR-00517,46-60,56,78.2,Female,South,Non-Smoker,Weekly,26.74,123.2,False,False,218.5,119.0,2024-06-13
+HR-00518,36-45,36,52.6,Female,West,Non-Smoker,Weekly,19.72,120.7,False,False,174.1,75.7,2024-02-09
+HR-00519,46-60,59,68.6,Male,North,Non-Smoker,Never,23.39,117.4,True,True,160.0,100.7,2024-05-21
+HR-00520,60+,70,74.3,Female,North,Smoker,Weekly,27.1,122.2,False,False,242.0,116.6,2025-08-20
+HR-00521,26-35,31,73.7,Male,West,Non-Smoker,Weekly,26.69,111.1,False,False,188.5,98.2,2024-07-12
+HR-00522,26-35,33,72.4,Female,West,Former Smoker,Never,23.98,109.2,False,True,135.6,55.0,2024-02-12
+HR-00523,60+,66,75.5,Female,East,Smoker,Daily,28.57,132.8,False,False,203.4,114.4,2025-03-11
+HR-00524,36-45,43,75.7,Female,North,Non-Smoker,Never,29.88,116.6,False,False,270.5,95.4,2025-10-05
+HR-00525,60+,67,70.7,Male,West,Smoker,Weekly,23.68,145.0,False,True,211.0,92.2,2024-06-12
+HR-00526,36-45,39,65.7,Male,South,Non-Smoker,Weekly,25.63,115.1,False,False,159.6,89.6,2024-02-01
+HR-00527,60+,68,72.6,Male,West,Former Smoker,Never,22.3,124.0,False,True,171.0,69.2,2024-04-12
+HR-00528,46-60,48,73.1,Male,West,Non-Smoker,Weekly,25.73,124.0,False,False,235.8,97.5,2024-04-03
+HR-00529,46-60,50,75.5,Male,West,Former Smoker,Weekly,25.02,142.5,False,False,211.2,70.9,2024-05-29
+HR-00530,60+,69,75.3,Male,East,Smoker,Weekly,27.98,142.0,False,False,251.3,98.0,2024-05-11
+HR-00531,36-45,41,55.4,Other,East,Former Smoker,Rarely,20.87,122.2,False,False,188.6,89.7,2025-04-10
+HR-00532,26-35,32,56.5,Male,East,Non-Smoker,Rarely,19.07,100.1,False,False,210.9,100.7,2024-06-11
+HR-00533,36-45,39,74.1,Male,North,Smoker,Weekly,24.49,109.8,False,True,168.6,76.3,2025-02-04
+HR-00534,46-60,53,88.6,Female,South,Non-Smoker,Rarely,28.57,116.2,False,True,194.0,123.4,2024-10-20
+HR-00535,18-25,23,69.2,Female,East,Smoker,Rarely,27.36,136.5,False,True,190.0,104.5,2025-04-22
+HR-00536,46-60,56,66.4,Female,West,Non-Smoker,Weekly,24.99,139.0,False,True,230.1,88.5,2025-04-23
+HR-00537,36-45,38,71.9,Female,East,Non-Smoker,Daily,26.07,113.9,False,True,188.6,72.7,2025-03-08
+HR-00538,60+,63,58.5,Female,East,Non-Smoker,Weekly,20.96,125.5,False,True,178.4,69.2,2025-10-13
+HR-00539,18-25,18,82.5,Female,North,Non-Smoker,Daily,30.69,108.5,False,True,168.5,95.0,2024-05-23
+HR-00540,26-35,34,70.9,Female,South,Non-Smoker,Daily,24.84,111.2,False,False,130.2,76.5,2025-01-17
+HR-00541,18-25,21,59.1,Female,East,Smoker,Weekly,21.54,121.4,False,False,115.7,102.1,2024-10-14
+HR-00542,26-35,34,66.7,Male,West,Non-Smoker,Daily,20.24,116.5,False,False,200.4,72.7,2025-01-23
+HR-00543,46-60,50,64.3,Male,South,Smoker,Weekly,20.16,153.9,False,False,189.0,73.7,2024-04-12
+HR-00544,36-45,43,85.5,Male,North,Non-Smoker,Rarely,31.86,146.6,False,False,175.6,103.1,2024-08-21
+HR-00545,36-45,42,67.2,Male,South,Smoker,Weekly,23.78,142.5,False,False,217.6,78.7,2025-11-17
+HR-00546,36-45,44,76.7,Female,North,Smoker,Never,34.4,140.9,False,False,234.7,102.3,2025-08-07
+HR-00547,46-60,49,82.4,Male,East,Non-Smoker,Never,25.58,124.0,False,False,201.8,111.1,2024-11-07
+HR-00548,26-35,31,59.4,Male,East,Smoker,Rarely,19.66,126.4,False,False,241.1,84.7,2024-03-21
+HR-00549,46-60,57,78.8,Male,West,Former Smoker,Never,23.79,127.3,False,True,206.1,96.9,2025-04-18
+HR-00550,46-60,56,79.6,Female,West,Smoker,Never,30.27,156.2,False,False,211.9,104.9,2024-08-07
+HR-00551,46-60,52,52.2,Male,North,Non-Smoker,Weekly,15.69,130.5,False,True,195.5,56.1,2024-08-28
+HR-00552,46-60,54,74.1,Female,North,Non-Smoker,Rarely,30.0,137.4,False,False,154.1,107.2,2024-03-11
+HR-00553,46-60,50,70.1,Female,South,Smoker,Daily,25.31,131.4,False,True,226.3,97.1,2024-07-30
+HR-00554,60+,77,75.4,Male,North,Non-Smoker,Rarely,23.96,162.9,False,True,136.6,116.2,2024-06-05
+HR-00555,36-45,45,70.4,Female,West,Smoker,Weekly,23.52,108.0,False,False,179.8,101.3,2024-01-25
+HR-00556,36-45,41,72.6,Male,North,Non-Smoker,Daily,27.52,151.1,False,False,182.3,90.6,2025-03-04
+HR-00557,26-35,35,84.8,Male,North,Smoker,Weekly,28.68,122.9,False,True,167.6,111.0,2025-12-08
+HR-00558,26-35,31,59.2,Female,West,Non-Smoker,Never,27.44,104.6,False,True,162.5,85.9,2024-04-01
+HR-00559,26-35,27,63.7,Female,West,Non-Smoker,Weekly,24.47,109.8,False,False,224.1,90.8,2024-02-08
+HR-00560,26-35,33,76.6,Male,North,Former Smoker,Weekly,21.63,99.1,False,False,207.4,80.1,2024-03-14
+HR-00561,36-45,45,75.8,Female,South,Former Smoker,Weekly,28.32,137.8,False,False,165.0,103.9,2025-02-02
+HR-00562,46-60,51,76.2,Male,East,Former Smoker,Weekly,20.87,114.2,False,True,175.0,83.6,2025-08-25
+HR-00563,46-60,47,103.3,Female,East,Former Smoker,Rarely,40.63,139.1,False,True,149.8,137.6,2024-08-14
+HR-00564,26-35,35,76.2,Female,West,Non-Smoker,Rarely,28.9,140.1,False,False,197.5,127.9,2024-03-27
+HR-00565,46-60,60,85.4,Female,South,Non-Smoker,Weekly,29.45,127.5,False,False,187.0,116.6,2024-03-11
+HR-00566,46-60,57,67.8,Female,North,Non-Smoker,Weekly,31.76,132.7,False,False,137.0,129.5,2025-03-19
+HR-00567,36-45,44,58.0,Male,South,Non-Smoker,Daily,19.94,107.3,False,False,186.4,60.8,2024-09-17
+HR-00568,36-45,36,65.1,Female,East,Non-Smoker,Weekly,25.56,118.9,False,False,190.7,66.3,2024-09-13
+HR-00569,46-60,54,79.6,Female,East,Former Smoker,Rarely,32.88,169.0,False,True,217.1,98.1,2024-06-23
+HR-00570,46-60,49,75.4,Female,East,Non-Smoker,Rarely,27.9,140.8,True,False,184.8,97.5,2025-10-16
+HR-00571,18-25,24,72.3,Male,West,Non-Smoker,Weekly,21.85,113.5,False,False,160.2,79.6,2024-09-30
+HR-00572,36-45,45,67.4,Male,West,Non-Smoker,Rarely,22.93,118.4,False,False,239.9,62.5,2025-05-31
+HR-00573,46-60,50,66.1,Male,South,Non-Smoker,Weekly,21.93,127.3,False,False,187.7,110.4,2025-06-25
+HR-00574,26-35,33,66.4,Male,South,Non-Smoker,Rarely,22.04,122.5,False,False,196.6,122.5,2024-02-13
+HR-00575,46-60,49,79.2,Male,East,Smoker,Weekly,24.58,123.5,False,False,183.7,115.1,2024-06-30
+HR-00576,18-25,24,77.6,Male,South,Non-Smoker,Rarely,22.7,124.3,False,False,189.9,102.3,2025-10-15
+HR-00577,60+,66,60.4,Female,South,Non-Smoker,Weekly,24.48,123.6,False,True,157.1,102.1,2025-10-06
+HR-00578,60+,65,86.5,Male,North,Former Smoker,Never,24.53,123.1,False,True,184.3,83.7,2024-10-29
+HR-00579,36-45,42,61.8,Female,South,Non-Smoker,Weekly,21.94,129.3,False,False,148.5,89.7,2024-04-24
+HR-00580,46-60,51,76.3,Female,East,Smoker,Daily,29.2,117.1,False,True,183.2,134.6,2024-08-05
+HR-00581,18-25,18,64.5,Female,West,Non-Smoker,Weekly,26.94,126.7,False,False,201.7,80.5,2025-11-23
+HR-00582,26-35,29,86.9,Male,West,Non-Smoker,Weekly,25.13,120.6,False,False,156.7,80.1,2025-05-06
+HR-00583,36-45,42,64.6,Female,South,Non-Smoker,Weekly,22.94,101.3,False,False,202.4,108.3,2024-02-25
+HR-00584,26-35,30,70.3,Female,North,Former Smoker,Weekly,28.12,124.3,False,False,217.0,111.3,2025-06-08
+HR-00585,46-60,57,78.7,Female,North,Smoker,Rarely,29.16,112.9,True,False,203.3,86.1,2024-04-17
+HR-00586,60+,76,63.2,Female,South,Non-Smoker,Weekly,21.71,147.7,False,False,232.2,93.9,2024-08-09
+HR-00587,26-35,28,67.1,Female,East,Non-Smoker,Rarely,28.72,119.1,False,True,188.1,82.8,2024-12-17
+HR-00588,26-35,33,65.4,Female,West,Smoker,Rarely,25.0,146.5,False,True,191.7,90.1,2024-09-13
+HR-00589,46-60,50,64.4,Female,West,Smoker,Weekly,24.92,143.4,False,True,220.5,112.7,2025-05-24
+HR-00590,60+,70,67.7,Male,North,Non-Smoker,Weekly,21.57,122.3,False,True,252.0,82.8,2024-04-24
+HR-00591,26-35,28,81.3,Female,East,Former Smoker,Daily,27.91,95.6,False,False,155.4,109.0,2025-10-02
+HR-00592,46-60,50,63.4,Male,South,Smoker,Weekly,21.51,117.8,False,False,172.6,92.1,2025-03-09
+HR-00593,60+,73,80.2,Female,North,Smoker,Rarely,29.09,125.6,False,True,185.9,144.8,2024-08-11
+HR-00594,18-25,21,75.9,Female,East,Non-Smoker,Never,26.5,141.9,False,False,196.5,92.3,2025-11-29
+HR-00595,26-35,27,51.1,Male,North,Non-Smoker,Rarely,14.76,114.1,False,False,204.2,74.7,2024-12-15
+HR-00596,36-45,40,75.6,Female,South,Former Smoker,Weekly,29.16,139.8,False,True,166.0,105.2,2024-10-31
+HR-00597,36-45,38,52.2,Male,East,Non-Smoker,Rarely,17.17,116.5,False,True,119.9,76.5,2024-01-16
+HR-00598,46-60,58,79.1,Male,South,Non-Smoker,Rarely,28.04,132.2,False,False,173.8,69.1,2025-12-28
+HR-00599,46-60,50,64.5,Male,East,Non-Smoker,Weekly,20.13,126.4,False,True,202.8,84.8,2025-09-09
+HR-00600,18-25,19,67.0,Male,South,Non-Smoker,Rarely,19.88,128.1,False,True,165.5,75.0,2024-05-08
+HR-00601,46-60,54,55.5,Male,West,Smoker,Daily,16.17,130.4,False,True,207.1,58.9,2025-11-22
+HR-00602,36-45,37,70.5,Male,North,Non-Smoker,Daily,22.91,109.2,False,False,164.4,86.7,2025-08-04
+HR-00603,60+,65,83.5,Female,North,Smoker,Daily,28.84,159.1,False,True,237.6,67.4,2024-11-03
+HR-00604,36-45,37,59.4,Female,East,Non-Smoker,Daily,22.26,118.8,False,True,188.7,81.4,2025-11-08
+HR-00605,36-45,36,66.6,Male,South,Non-Smoker,Never,21.1,115.6,False,True,194.8,89.9,2025-02-12
+HR-00606,46-60,54,76.5,Female,East,Non-Smoker,Weekly,29.45,96.9,False,False,194.6,101.6,2025-05-17
+HR-00607,46-60,57,77.2,Male,North,Smoker,Weekly,25.38,140.9,False,False,218.7,89.6,2024-05-13
+HR-00608,46-60,53,41.7,Female,East,Non-Smoker,Weekly,17.61,128.1,False,False,202.3,85.7,2024-03-20
+HR-00609,18-25,21,91.3,Male,West,Non-Smoker,Weekly,29.09,120.9,False,False,142.7,76.3,2025-01-20
+HR-00610,46-60,54,77.4,Female,North,Smoker,Weekly,33.45,130.6,False,True,212.5,104.3,2024-08-26
+HR-00611,26-35,30,76.6,Male,South,Non-Smoker,Daily,25.79,114.1,False,False,196.7,89.9,2025-12-17
+HR-00612,46-60,50,68.9,Female,West,Non-Smoker,Rarely,25.87,125.2,False,False,219.8,79.7,2024-03-03
+HR-00613,18-25,25,45.3,Male,East,Non-Smoker,Daily,12.17,118.0,False,False,182.9,77.6,2025-07-10
+HR-00614,46-60,53,79.1,Female,North,Former Smoker,Rarely,29.23,141.4,False,False,162.4,103.8,2025-03-15
+HR-00615,26-35,34,61.9,Male,North,Non-Smoker,Weekly,22.69,118.6,False,False,154.4,84.0,2025-10-03
+HR-00616,26-35,27,74.4,Female,West,Non-Smoker,Rarely,27.11,133.4,False,False,160.4,130.5,2025-12-29
+HR-00617,46-60,57,68.8,Female,West,Non-Smoker,Rarely,27.13,132.6,False,True,197.4,96.0,2025-09-27
+HR-00618,46-60,50,73.5,Female,South,Non-Smoker,Daily,30.03,125.8,True,True,184.1,94.6,2024-09-30
+HR-00619,36-45,37,59.7,Female,South,Non-Smoker,Daily,24.36,126.3,False,True,147.6,82.3,2025-05-22
+HR-00620,60+,68,88.1,Other,West,Non-Smoker,Never,35.2,125.0,False,False,167.6,93.7,2024-04-28
+HR-00621,36-45,39,55.0,Male,North,Non-Smoker,Weekly,17.42,123.8,False,False,121.6,94.5,2024-12-20
+HR-00622,46-60,46,97.1,Male,North,Non-Smoker,Rarely,33.92,112.7,True,True,100.0,90.6,2024-07-15
+HR-00623,46-60,50,97.5,Male,West,Former Smoker,Daily,32.83,120.5,False,False,183.8,92.6,2024-07-01
+HR-00624,36-45,37,88.6,Male,North,Non-Smoker,Weekly,29.32,100.2,False,False,244.0,85.5,2025-02-20
+HR-00625,46-60,53,86.3,Female,West,Non-Smoker,Weekly,33.89,133.4,True,False,239.8,87.5,2024-04-02
+HR-00626,36-45,38,73.1,Other,South,Former Smoker,Never,22.69,144.2,False,False,152.3,58.3,2025-02-19
+HR-00627,36-45,40,83.4,Other,West,Former Smoker,Weekly,34.01,128.8,False,False,185.2,92.6,2024-10-19
+HR-00628,60+,66,71.4,Female,North,Smoker,Rarely,28.55,146.6,False,False,168.9,117.4,2024-06-16
+HR-00629,26-35,30,49.6,Female,West,Non-Smoker,Rarely,14.47,145.9,False,True,137.8,80.3,2025-02-14
+HR-00630,18-25,18,84.8,Female,North,Non-Smoker,Daily,31.17,124.8,False,False,133.2,117.5,2025-07-02
+HR-00631,60+,70,86.5,Female,North,Non-Smoker,Weekly,37.29,134.8,False,True,194.2,125.7,2025-03-21
+HR-00632,60+,84,74.3,Male,East,Non-Smoker,Weekly,27.76,137.2,False,False,204.5,116.1,2024-03-05
+HR-00633,36-45,40,54.7,Female,East,Non-Smoker,Weekly,22.58,124.0,False,False,188.1,120.5,2025-02-14
+HR-00634,18-25,18,59.7,Female,West,Non-Smoker,Rarely,21.07,105.7,False,False,185.3,78.7,2025-03-30
+HR-00635,36-45,41,47.7,Male,North,Non-Smoker,Weekly,14.3,112.6,False,True,172.2,81.2,2025-05-13
+HR-00636,36-45,42,81.0,Male,North,Non-Smoker,Weekly,31.15,142.4,False,True,183.3,97.9,2024-11-06
+HR-00637,36-45,43,50.5,Other,East,Non-Smoker,Rarely,16.83,135.5,False,True,152.3,109.6,2024-03-10
+HR-00638,26-35,29,71.5,Other,West,Non-Smoker,Rarely,25.97,99.9,False,False,136.2,88.8,2024-04-02
+HR-00639,46-60,55,61.1,Female,South,Smoker,Weekly,21.43,119.1,False,True,160.8,80.8,2024-08-30
+HR-00640,46-60,54,54.0,Female,West,Former Smoker,Weekly,19.81,122.3,False,False,208.3,99.8,2025-04-08
+HR-00641,18-25,24,70.3,Male,West,Non-Smoker,Weekly,28.15,128.1,False,True,161.1,75.7,2025-06-23
+HR-00642,46-60,56,67.3,Male,West,Non-Smoker,Rarely,21.04,144.8,True,False,139.0,100.8,2025-05-06
+HR-00643,60+,77,83.9,Female,East,Non-Smoker,Weekly,28.87,178.1,False,False,203.3,113.3,2024-08-15
+HR-00644,46-60,49,55.3,Female,East,Non-Smoker,Weekly,20.82,120.8,False,True,151.9,86.1,2024-11-17
+HR-00645,36-45,41,60.4,Female,East,Smoker,Daily,19.82,117.5,False,False,240.1,95.5,2024-02-04
+HR-00646,36-45,44,41.2,Female,East,Non-Smoker,Rarely,14.62,129.0,False,False,167.4,56.1,2025-08-05
+HR-00647,46-60,55,45.0,Male,East,Non-Smoker,Rarely,16.01,117.8,False,False,209.8,88.9,2024-09-15
+HR-00648,18-25,20,88.6,Female,East,Non-Smoker,Weekly,33.03,119.5,False,False,198.5,85.6,2025-01-06
+HR-00649,46-60,48,95.4,Male,South,Non-Smoker,Rarely,35.52,129.1,False,True,159.5,153.2,2024-11-24
+HR-00650,36-45,40,70.5,Male,East,Non-Smoker,Rarely,21.13,89.1,False,False,183.1,89.6,2024-07-27
+HR-00651,60+,74,63.6,Male,West,Non-Smoker,Daily,21.71,139.4,False,True,218.6,87.7,2024-05-02
+HR-00652,36-45,43,66.2,Male,West,Former Smoker,Rarely,24.55,124.0,False,True,186.2,68.0,2025-11-27
+HR-00653,60+,71,83.6,Female,East,Non-Smoker,Weekly,33.03,159.3,True,True,211.3,131.0,2024-03-28
+HR-00654,26-35,29,66.9,Male,North,Non-Smoker,Never,22.22,119.3,False,False,136.6,78.9,2025-11-20
+HR-00655,46-60,55,74.1,Male,East,Non-Smoker,Weekly,21.1,113.2,False,False,206.3,78.0,2024-03-23
+HR-00656,46-60,51,70.6,Female,South,Non-Smoker,Weekly,25.18,126.7,False,True,174.5,100.3,2024-03-10
+HR-00657,26-35,33,61.7,Female,North,Non-Smoker,Weekly,22.23,93.7,False,False,186.2,97.1,2025-10-21
+HR-00658,46-60,49,64.2,Male,North,Non-Smoker,Weekly,21.34,111.4,False,True,212.6,100.7,2025-11-21
+HR-00659,60+,64,75.8,Male,East,Smoker,Rarely,24.79,143.6,False,True,227.3,98.4,2025-10-15
+HR-00660,36-45,41,57.8,Male,West,Non-Smoker,Weekly,16.95,118.1,False,False,191.4,85.6,2025-07-20
+HR-00661,18-25,21,72.5,Female,East,Non-Smoker,Weekly,27.98,131.0,False,False,186.6,92.4,2024-12-25
+HR-00662,46-60,46,64.5,Male,South,Non-Smoker,Weekly,20.99,100.1,False,False,204.2,94.4,2024-03-18
+HR-00663,26-35,32,75.0,Male,North,Non-Smoker,Never,25.16,118.9,False,True,217.7,96.0,2025-03-07
+HR-00664,36-45,41,86.1,Male,East,Non-Smoker,Rarely,28.56,121.5,False,False,180.7,113.7,2025-01-14
+HR-00665,36-45,45,68.0,Female,North,Former Smoker,Weekly,22.76,138.6,False,False,188.8,91.2,2025-06-21
+HR-00666,18-25,20,78.0,Male,West,Non-Smoker,Weekly,25.77,126.1,False,False,194.1,72.0,2024-01-26
+HR-00667,18-25,22,45.7,Female,West,Non-Smoker,Daily,16.78,121.6,False,False,155.6,74.6,2024-02-26
+HR-00668,46-60,53,70.3,Male,West,Smoker,Never,24.32,150.5,False,True,164.1,107.0,2025-03-05
+HR-00669,36-45,38,69.5,Female,South,Non-Smoker,Rarely,25.12,119.8,False,False,193.5,60.2,2025-09-16
+HR-00670,18-25,18,89.8,Male,North,Non-Smoker,Rarely,33.33,138.0,False,True,160.9,62.9,2025-11-12
+HR-00671,46-60,58,53.0,Male,South,Non-Smoker,Never,18.63,115.8,False,False,158.9,105.4,2025-02-19
+HR-00672,46-60,50,69.4,Male,West,Smoker,Daily,20.4,113.0,False,False,213.5,115.1,2024-09-25
+HR-00673,26-35,35,86.3,Female,North,Non-Smoker,Rarely,34.17,138.1,False,True,217.8,77.7,2024-12-10
+HR-00674,26-35,26,58.3,Female,West,Smoker,Weekly,21.74,98.1,False,False,138.3,85.1,2025-01-06
+HR-00675,46-60,59,69.1,Male,North,Former Smoker,Daily,28.17,142.5,True,False,222.0,93.3,2025-03-27
+HR-00676,46-60,51,74.7,Male,North,Smoker,Weekly,23.58,130.5,False,True,129.1,88.4,2024-06-15
+HR-00677,60+,82,76.7,Female,North,Former Smoker,Weekly,30.84,160.1,False,False,197.1,115.0,2024-10-10
+HR-00678,46-60,52,94.6,Female,West,Smoker,Never,33.94,134.5,False,True,252.3,82.1,2025-01-29
+HR-00679,46-60,52,76.2,Male,East,Former Smoker,Weekly,24.81,131.0,False,True,179.6,75.6,2025-09-13
+HR-00680,36-45,43,85.7,Male,South,Smoker,Rarely,29.47,135.7,False,False,197.5,91.5,2025-08-08
+HR-00681,46-60,58,67.2,Female,East,Smoker,Rarely,26.83,125.3,False,True,226.1,95.9,2025-07-04
+HR-00682,46-60,55,62.3,Female,East,Smoker,Rarely,26.11,123.1,False,False,154.7,77.6,2024-06-06
+HR-00683,60+,65,74.7,Female,East,Former Smoker,Never,26.12,142.6,False,False,199.3,113.1,2024-10-23
+HR-00684,36-45,38,55.3,Female,East,Non-Smoker,Weekly,22.93,123.0,False,True,181.5,81.2,2025-02-08
+HR-00685,36-45,39,75.1,Female,North,Smoker,Weekly,30.42,122.6,True,True,244.5,89.3,2025-12-07
+HR-00686,36-45,39,64.6,Male,South,Non-Smoker,Daily,24.12,123.4,False,True,145.7,94.6,2024-09-15
+HR-00687,46-60,58,63.5,Male,East,Former Smoker,Weekly,20.6,151.2,False,True,182.0,89.6,2025-11-01
+HR-00688,60+,68,83.7,Male,North,Non-Smoker,Never,24.39,131.0,False,False,173.2,113.0,2025-06-29
+HR-00689,36-45,39,55.6,Male,South,Smoker,Weekly,18.05,115.0,False,False,163.4,67.6,2025-04-07
+HR-00690,36-45,40,78.6,Male,North,Smoker,Weekly,29.13,105.4,False,True,224.6,71.6,2025-05-27
+HR-00691,46-60,51,65.0,Male,West,Former Smoker,Weekly,21.08,127.3,False,True,188.9,85.0,2025-08-01
+HR-00692,36-45,42,83.5,Female,North,Non-Smoker,Weekly,29.9,137.4,False,False,166.7,97.8,2025-05-25
+HR-00693,46-60,60,67.1,Male,North,Smoker,Rarely,20.69,142.3,False,True,191.5,71.4,2025-05-05
+HR-00694,18-25,18,74.3,Male,East,Smoker,Weekly,23.4,116.6,False,False,162.9,59.2,2024-10-02
+HR-00695,26-35,34,70.8,Female,North,Former Smoker,Rarely,28.26,137.0,False,False,163.8,95.8,2024-11-08
+HR-00696,26-35,34,77.6,Female,South,Former Smoker,Rarely,31.77,136.1,False,True,141.7,83.5,2025-03-13
+HR-00697,18-25,18,68.1,Female,South,Non-Smoker,Rarely,23.27,129.6,False,False,159.5,57.9,2025-09-07
+HR-00698,26-35,32,48.5,Female,North,Non-Smoker,Weekly,17.31,130.6,False,False,165.7,97.0,2025-04-20
+HR-00699,26-35,32,80.5,Female,West,Non-Smoker,Rarely,32.62,146.6,False,False,154.6,85.9,2025-12-22
+HR-00700,36-45,43,68.7,Male,East,Former Smoker,Daily,21.96,122.7,False,False,187.3,108.3,2025-05-11
+HR-00701,60+,63,81.6,Male,North,Non-Smoker,Weekly,30.91,121.0,False,True,202.7,104.6,2024-10-24
+HR-00702,36-45,42,77.9,Female,East,Smoker,Rarely,32.81,139.1,False,False,178.7,104.9,2025-02-23
+HR-00703,26-35,31,59.0,Male,East,Smoker,Rarely,18.36,128.1,False,False,183.1,77.8,2025-03-31
+HR-00704,36-45,45,59.0,Male,East,Non-Smoker,Weekly,19.42,144.8,False,False,244.7,55.0,2025-09-24
+HR-00705,60+,62,79.9,Male,East,Non-Smoker,Rarely,28.34,153.1,False,False,254.7,81.8,2024-07-05
+HR-00706,26-35,31,64.7,Male,West,Non-Smoker,Daily,23.15,145.8,False,False,145.6,84.3,2024-06-30
+HR-00707,26-35,32,79.7,Male,South,Former Smoker,Rarely,24.27,129.6,False,False,150.2,94.1,2024-05-27
+HR-00708,46-60,54,73.9,Male,South,Non-Smoker,Never,27.69,135.7,False,True,160.4,67.6,2024-02-10
+HR-00709,36-45,43,82.0,Female,East,Non-Smoker,Weekly,31.49,112.2,False,False,212.5,97.9,2025-05-07
+HR-00710,46-60,56,76.4,Female,West,Smoker,Rarely,31.44,139.6,False,False,192.2,83.5,2025-12-03
+HR-00711,46-60,46,73.6,Male,East,Non-Smoker,Rarely,24.49,120.4,False,False,191.6,96.3,2025-03-24
+HR-00712,46-60,57,67.0,Female,North,Former Smoker,Rarely,25.66,135.6,False,True,248.0,96.5,2024-02-14
+HR-00713,26-35,30,71.0,Male,South,Non-Smoker,Rarely,23.73,121.2,False,False,174.2,99.4,2024-09-23
+HR-00714,46-60,46,84.4,Female,East,Non-Smoker,Rarely,32.69,138.2,False,False,204.7,119.1,2025-10-21
+HR-00715,36-45,43,69.1,Female,North,Non-Smoker,Weekly,28.22,127.1,False,False,197.5,103.1,2024-02-07
+HR-00716,26-35,28,74.3,Male,West,Non-Smoker,Rarely,23.6,131.7,False,True,156.7,100.6,2025-03-22
+HR-00717,18-25,23,67.9,Female,West,Non-Smoker,Weekly,28.95,85.0,False,False,199.6,84.1,2024-11-17
+HR-00718,46-60,56,77.8,Female,West,Smoker,Never,28.32,136.4,False,True,179.6,147.3,2025-11-01
+HR-00719,36-45,41,90.2,Female,North,Non-Smoker,Weekly,37.33,148.2,False,True,219.2,83.6,2025-01-09
+HR-00720,26-35,31,82.7,Female,East,Non-Smoker,Weekly,29.17,148.2,False,False,158.7,83.8,2025-02-16
+HR-00721,36-45,45,71.0,Female,East,Non-Smoker,Rarely,27.84,138.5,False,True,170.9,110.9,2025-06-11
+HR-00722,60+,63,74.7,Male,East,Non-Smoker,Weekly,21.76,155.1,False,True,165.5,107.3,2025-08-22
+HR-00723,18-25,18,58.3,Female,West,Former Smoker,Weekly,24.55,118.1,False,False,140.8,92.3,2025-01-11
+HR-00724,18-25,24,65.4,Female,South,Non-Smoker,Rarely,26.45,119.5,False,True,158.7,99.3,2025-06-10
+HR-00725,26-35,32,72.2,Female,East,Former Smoker,Daily,26.61,129.8,False,False,107.7,55.0,2025-08-10
+HR-00726,60+,68,83.0,Male,East,Non-Smoker,Daily,28.86,139.2,True,False,192.7,130.5,2025-01-18
+HR-00727,46-60,50,79.6,Female,West,Non-Smoker,Weekly,26.39,120.1,False,False,173.3,92.0,2025-06-06
+HR-00728,46-60,58,58.2,Male,West,Non-Smoker,Weekly,18.42,122.6,False,False,214.8,110.7,2024-09-22
+HR-00729,26-35,29,79.8,Female,South,Non-Smoker,Weekly,26.1,106.9,False,False,185.7,55.0,2024-09-16
+HR-00730,26-35,29,67.0,Male,West,Smoker,Daily,20.84,125.3,False,False,166.0,87.7,2024-01-03
+HR-00731,46-60,53,59.1,Female,North,Non-Smoker,Weekly,20.53,128.5,False,False,176.6,80.7,2025-05-03
+HR-00732,46-60,47,86.3,Female,South,Non-Smoker,Weekly,35.72,129.5,False,True,179.0,114.1,2024-07-02
+HR-00733,46-60,54,88.6,Male,East,Smoker,Daily,32.72,128.1,True,False,243.7,108.7,2025-08-17
+HR-00734,36-45,43,72.9,Female,North,Smoker,Rarely,34.4,138.3,False,False,171.9,108.0,2025-11-25
+HR-00735,46-60,50,79.1,Male,South,Former Smoker,Rarely,24.57,139.5,False,True,167.3,75.6,2025-10-01
+HR-00736,46-60,48,79.6,Female,East,Former Smoker,Daily,29.13,116.3,False,True,154.6,96.8,2024-07-20
+HR-00737,46-60,58,88.3,Female,East,Smoker,Weekly,37.82,123.2,True,True,163.2,106.8,2025-04-20
+HR-00738,46-60,58,85.3,Male,North,Smoker,Never,29.42,147.8,False,False,213.3,109.5,2025-07-02
+HR-00739,18-25,22,51.3,Male,South,Smoker,Rarely,15.87,94.9,False,False,187.0,92.9,2025-01-04
+HR-00740,18-25,18,90.9,Male,North,Non-Smoker,Weekly,30.4,126.2,False,True,202.6,92.7,2025-01-06
+HR-00741,60+,61,84.7,Male,East,Smoker,Weekly,29.7,157.8,False,False,235.8,80.6,2024-11-15
+HR-00742,60+,64,66.2,Female,South,Non-Smoker,Weekly,26.28,157.2,True,True,263.7,101.4,2024-08-13
+HR-00743,26-35,31,56.0,Female,East,Smoker,Rarely,23.22,130.2,False,False,185.1,130.9,2025-02-22
+HR-00744,18-25,18,77.8,Male,East,Former Smoker,Never,22.03,123.7,False,True,159.4,109.3,2025-12-24
+HR-00745,46-60,47,71.9,Female,West,Non-Smoker,Never,27.16,158.8,False,True,149.1,55.0,2024-06-08
+HR-00746,46-60,60,75.8,Male,North,Smoker,Weekly,23.77,102.7,False,False,225.5,96.8,2024-02-04
+HR-00747,60+,73,82.3,Female,West,Former Smoker,Weekly,27.26,134.4,False,True,205.8,119.2,2024-02-11
+HR-00748,46-60,54,64.3,Male,North,Non-Smoker,Daily,23.15,141.2,False,False,208.3,90.2,2025-02-28
+HR-00749,36-45,40,56.0,Female,North,Non-Smoker,Weekly,18.99,117.7,False,True,149.1,76.9,2024-07-16
+HR-00750,26-35,33,73.2,Female,North,Former Smoker,Weekly,30.58,141.6,False,True,186.3,90.3,2024-12-02
+HR-00751,46-60,46,63.7,Male,North,Former Smoker,Rarely,21.96,125.7,False,True,190.6,99.0,2025-11-24
+HR-00752,36-45,42,71.4,Female,West,Non-Smoker,Weekly,24.62,127.7,False,False,186.2,71.7,2024-02-25
+HR-00753,26-35,31,57.2,Other,North,Non-Smoker,Never,19.81,115.1,True,True,156.0,103.1,2024-05-07
+HR-00754,60+,77,70.8,Male,East,Smoker,Daily,22.48,132.7,True,True,250.4,98.5,2024-06-05
+HR-00755,60+,73,81.9,Male,South,Non-Smoker,Daily,23.81,131.4,False,True,259.9,83.8,2024-11-29
+HR-00756,60+,63,79.4,Female,North,Non-Smoker,Rarely,29.19,140.8,False,True,164.9,121.5,2025-05-21
+HR-00757,26-35,32,59.0,Male,South,Non-Smoker,Rarely,18.51,108.4,False,False,196.0,55.6,2024-05-13
+HR-00758,46-60,59,57.7,Male,North,Non-Smoker,Weekly,17.99,141.9,False,True,112.8,79.9,2024-03-20
+HR-00759,46-60,56,71.5,Male,South,Non-Smoker,Rarely,25.97,141.1,False,False,210.1,87.2,2024-03-03
+HR-00760,46-60,53,77.7,Female,East,Smoker,Weekly,28.43,147.0,False,False,149.1,135.0,2025-08-07
+HR-00761,60+,65,77.3,Male,East,Smoker,Daily,27.9,122.8,False,False,194.6,89.9,2024-01-22
+HR-00762,46-60,56,65.2,Male,South,Smoker,Weekly,24.03,109.4,False,False,166.6,58.2,2025-04-01
+HR-00763,46-60,57,75.0,Female,West,Non-Smoker,Weekly,32.57,136.6,False,True,186.0,94.2,2025-02-26
+HR-00764,46-60,56,89.3,Female,East,Non-Smoker,Rarely,32.73,174.0,False,True,214.9,111.7,2024-03-14
+HR-00765,46-60,51,73.2,Female,South,Non-Smoker,Weekly,30.51,149.5,False,False,136.1,113.5,2025-02-07
+HR-00766,18-25,19,47.3,Male,South,Non-Smoker,Rarely,19.47,106.3,False,False,157.3,117.6,2024-07-28
+HR-00767,46-60,47,72.7,Female,North,Non-Smoker,Rarely,23.16,132.8,False,True,171.2,115.1,2025-01-10
+HR-00768,36-45,38,93.7,Female,West,Non-Smoker,Daily,36.49,140.3,True,False,224.0,105.7,2024-04-10
+HR-00769,26-35,27,52.4,Male,West,Non-Smoker,Daily,14.77,96.5,False,False,184.6,61.3,2025-05-02
+HR-00770,60+,71,73.5,Female,South,Non-Smoker,Weekly,25.4,156.4,False,False,168.2,128.4,2025-08-05
+HR-00771,60+,72,70.5,Male,East,Smoker,Rarely,24.89,136.6,False,True,200.6,94.3,2024-01-03
+HR-00772,60+,66,73.7,Male,East,Smoker,Rarely,29.3,137.5,False,False,253.5,92.2,2025-01-24
+HR-00773,46-60,50,72.9,Male,East,Former Smoker,Rarely,23.4,129.0,True,False,207.5,85.3,2025-04-17
+HR-00774,60+,66,86.2,Female,North,Smoker,Weekly,32.72,155.4,True,False,184.2,85.7,2024-01-03
+HR-00775,46-60,46,71.1,Male,West,Non-Smoker,Weekly,25.66,118.4,False,False,177.4,85.6,2025-06-12
+HR-00776,46-60,49,85.8,Male,West,Non-Smoker,Weekly,31.75,110.7,False,False,180.3,96.9,2025-01-31
+HR-00777,26-35,30,66.8,Male,West,Non-Smoker,Weekly,20.74,123.0,False,False,159.4,96.0,2024-08-11
+HR-00778,46-60,52,66.6,Male,West,Non-Smoker,Rarely,20.8,101.5,False,False,140.9,83.6,2024-12-18
+HR-00779,46-60,47,62.2,Male,West,Non-Smoker,Weekly,17.85,120.4,False,True,166.6,64.1,2025-05-12
+HR-00780,26-35,26,45.9,Female,East,Non-Smoker,Weekly,16.01,130.0,False,False,210.8,55.0,2025-04-14
+HR-00781,36-45,45,73.3,Male,North,Non-Smoker,Weekly,23.79,134.3,True,False,173.6,94.8,2025-07-20
+HR-00782,36-45,45,94.6,Male,South,Non-Smoker,Weekly,34.78,146.4,False,True,181.4,104.0,2024-01-26
+HR-00783,60+,73,78.9,Female,North,Smoker,Rarely,30.56,150.3,True,False,218.4,97.4,2025-07-28
+HR-00784,46-60,59,79.9,Male,North,Former Smoker,Weekly,27.53,166.1,False,True,255.5,91.5,2024-01-26
+HR-00785,46-60,46,70.2,Female,West,Smoker,Never,28.83,122.3,False,False,197.1,103.5,2025-04-19
+HR-00786,46-60,50,67.7,Male,West,Smoker,Rarely,20.63,132.3,False,True,230.1,113.1,2024-09-12
+HR-00787,46-60,47,87.1,Male,East,Non-Smoker,Never,26.59,123.5,False,True,168.8,81.6,2024-02-16
+HR-00788,36-45,43,93.9,Male,East,Non-Smoker,Rarely,33.22,143.6,False,True,175.7,102.1,2025-05-17
+HR-00789,26-35,30,86.1,Male,North,Smoker,Rarely,26.27,121.0,False,True,186.9,105.7,2025-02-07
+HR-00790,36-45,44,79.5,Male,North,Non-Smoker,Rarely,26.37,150.1,False,False,161.9,80.5,2025-05-01
+HR-00791,26-35,35,69.2,Female,West,Non-Smoker,Weekly,26.01,116.9,False,False,172.0,90.3,2024-10-01
+HR-00792,26-35,27,70.4,Male,South,Non-Smoker,Weekly,24.62,138.0,False,False,197.4,86.1,2024-07-22
+HR-00793,46-60,54,62.0,Female,East,Former Smoker,Rarely,24.82,138.8,False,False,167.7,72.8,2025-04-01
+HR-00794,46-60,52,53.5,Female,South,Smoker,Daily,20.58,127.5,False,True,200.8,92.9,2024-06-06
+HR-00795,18-25,19,53.4,Male,North,Non-Smoker,Daily,17.2,119.3,False,False,187.2,77.1,2025-08-15
+HR-00796,36-45,44,70.5,Female,West,Smoker,Rarely,27.9,132.0,False,False,172.5,104.7,2025-05-13
+HR-00797,60+,61,68.4,Male,West,Non-Smoker,Daily,23.08,137.7,False,False,225.3,75.2,2025-12-30
+HR-00798,60+,62,54.4,Male,East,Non-Smoker,Weekly,14.89,126.3,False,False,197.3,87.2,2024-01-20
+HR-00799,60+,61,71.5,Male,South,Non-Smoker,Rarely,21.31,123.0,False,False,190.0,117.0,2025-03-03
+HR-00800,46-60,47,66.4,Female,East,Non-Smoker,Weekly,25.93,124.4,False,False,129.3,129.4,2025-02-10
+HR-00801,26-35,33,59.5,Female,West,Smoker,Never,24.44,100.2,False,False,178.0,110.1,2025-09-18
+HR-00802,26-35,30,63.8,Male,East,Non-Smoker,Weekly,21.43,130.1,False,False,184.9,64.3,2024-11-05
+HR-00803,46-60,51,71.9,Female,South,Smoker,Never,27.34,115.2,True,False,249.0,104.5,2025-11-14
+HR-00804,46-60,52,63.4,Female,South,Non-Smoker,Rarely,23.81,126.9,False,False,204.7,85.2,2024-06-23
+HR-00805,60+,65,83.5,Male,East,Smoker,Weekly,26.64,145.2,False,True,240.8,105.1,2025-09-15
+HR-00806,60+,62,49.2,Female,South,Smoker,Daily,18.77,142.1,False,False,173.4,78.0,2025-01-14
+HR-00807,36-45,44,46.1,Female,East,Smoker,Weekly,19.55,101.0,False,False,192.0,57.4,2025-11-20
+HR-00808,26-35,27,67.9,Female,North,Non-Smoker,Weekly,26.25,119.4,False,True,206.7,82.6,2024-06-07
+HR-00809,36-45,41,70.7,Other,North,Former Smoker,Weekly,29.25,134.1,False,False,156.8,108.1,2024-07-08
+HR-00810,46-60,49,80.3,Male,West,Non-Smoker,Never,27.49,131.2,False,False,213.9,101.3,2025-02-15
+HR-00811,36-45,43,63.3,Male,South,Smoker,Weekly,17.91,140.2,False,False,215.5,91.4,2025-02-06
+HR-00812,36-45,37,58.0,Female,South,Smoker,Rarely,24.43,113.1,False,True,198.7,93.2,2024-04-18
+HR-00813,46-60,50,70.5,Male,East,Non-Smoker,Daily,21.62,101.1,True,True,178.3,97.4,2025-04-20
+HR-00814,36-45,38,68.9,Male,South,Non-Smoker,Never,23.24,134.1,False,False,152.1,97.6,2024-10-23
+HR-00815,36-45,37,87.7,Other,West,Non-Smoker,Weekly,29.89,119.8,False,False,228.8,90.6,2024-04-20
+HR-00816,46-60,51,66.8,Male,North,Non-Smoker,Weekly,24.9,107.1,False,False,205.8,95.7,2025-01-07
+HR-00817,36-45,40,68.8,Male,West,Non-Smoker,Weekly,21.35,121.3,False,False,190.5,116.9,2025-05-24
+HR-00818,46-60,50,100.3,Female,North,Non-Smoker,Daily,39.76,153.7,False,True,175.9,112.0,2024-01-24
+HR-00819,46-60,50,68.3,Male,South,Non-Smoker,Rarely,20.38,110.6,True,True,188.6,89.9,2025-11-02
+HR-00820,26-35,29,74.8,Male,East,Non-Smoker,Weekly,25.12,151.2,False,False,178.5,89.6,2025-03-21
+HR-00821,36-45,39,77.0,Female,West,Smoker,Weekly,29.19,116.3,False,True,203.5,91.4,2024-07-09
+HR-00822,60+,68,81.5,Male,North,Non-Smoker,Weekly,26.57,139.1,False,False,219.8,93.7,2025-07-01
+HR-00823,26-35,29,71.6,Male,East,Smoker,Rarely,22.02,103.2,False,False,163.9,88.2,2025-09-07
+HR-00824,18-25,18,69.1,Male,North,Non-Smoker,Daily,25.78,117.1,False,False,125.6,76.7,2025-11-28
+HR-00825,18-25,18,68.0,Female,North,Non-Smoker,Daily,26.25,115.1,False,True,169.1,83.3,2025-07-30
+HR-00826,46-60,46,63.2,Male,West,Non-Smoker,Daily,20.91,106.3,False,False,136.0,75.1,2024-05-28
+HR-00827,46-60,46,74.0,Female,East,Smoker,Weekly,24.49,164.3,False,True,187.8,94.1,2024-04-29
+HR-00828,36-45,44,94.2,Male,South,Non-Smoker,Daily,37.08,127.2,True,True,169.3,114.9,2024-06-01
+HR-00829,60+,64,91.8,Male,East,Former Smoker,Never,30.66,132.1,False,True,210.4,100.6,2025-10-01
+HR-00830,18-25,18,70.4,Female,South,Non-Smoker,Weekly,29.39,131.1,False,True,222.2,55.0,2024-08-10
+HR-00831,46-60,52,81.1,Female,South,Non-Smoker,Rarely,34.47,159.2,False,True,134.4,114.6,2024-08-29
+HR-00832,60+,69,62.4,Female,South,Non-Smoker,Weekly,22.48,150.8,False,True,263.5,99.1,2025-10-12
+HR-00833,26-35,29,65.0,Male,South,Smoker,Weekly,18.43,101.5,False,False,179.3,64.0,2024-05-29
+HR-00834,36-45,40,80.8,Female,West,Non-Smoker,Weekly,30.64,131.2,False,False,190.7,110.1,2024-10-24
+HR-00835,26-35,35,86.6,Female,South,Non-Smoker,Weekly,31.48,102.4,False,False,138.1,72.6,2024-08-04
+HR-00836,26-35,33,59.3,Male,South,Non-Smoker,Weekly,20.32,131.6,False,False,204.4,101.8,2024-08-08
+HR-00837,36-45,41,63.7,Male,East,Non-Smoker,Weekly,21.94,102.8,False,False,182.8,87.2,2025-03-10
+HR-00838,60+,67,98.8,Female,West,Non-Smoker,Weekly,38.82,133.8,False,True,196.8,75.1,2025-06-25
+HR-00839,60+,74,79.6,Male,South,Former Smoker,Never,31.27,143.0,False,True,148.9,110.9,2024-07-12
+HR-00840,36-45,41,91.4,Female,West,Non-Smoker,Weekly,33.03,136.0,False,False,183.7,92.9,2024-01-28
+HR-00841,60+,75,76.1,Female,South,Non-Smoker,Weekly,25.84,137.1,False,True,227.4,93.0,2025-04-11
+HR-00842,46-60,47,73.2,Male,East,Former Smoker,Daily,25.81,148.5,False,False,178.9,81.5,2025-02-04
+HR-00843,60+,72,69.6,Male,West,Non-Smoker,Weekly,25.33,148.4,False,True,234.7,98.8,2025-04-26
+HR-00844,36-45,45,81.3,Male,South,Non-Smoker,Rarely,27.3,137.1,False,False,216.0,86.7,2024-11-24
+HR-00845,46-60,48,86.7,Male,North,Smoker,Daily,24.95,112.7,False,False,180.2,61.8,2025-07-21
+HR-00846,46-60,51,58.3,Male,East,Former Smoker,Rarely,16.38,147.3,False,True,232.8,106.9,2025-04-01
+HR-00847,60+,85,70.6,Female,North,Smoker,Weekly,26.55,134.7,False,False,223.5,102.0,2025-07-07
+HR-00848,46-60,59,82.7,Male,South,Non-Smoker,Daily,28.1,157.6,False,False,194.7,87.6,2025-06-17
+HR-00849,26-35,35,72.2,Female,West,Former Smoker,Never,31.02,152.9,False,False,180.5,76.7,2024-12-28
+HR-00850,60+,61,66.0,Male,South,Non-Smoker,Weekly,20.16,138.2,False,True,196.6,105.4,2024-08-25
+HR-00851,36-45,41,81.6,Male,East,Former Smoker,Rarely,26.35,139.9,False,False,108.0,70.7,2025-02-28
+HR-00852,36-45,39,82.5,Male,East,Former Smoker,Weekly,28.71,86.9,True,False,175.2,96.9,2025-04-09
+HR-00853,46-60,60,71.4,Female,North,Former Smoker,Never,28.33,133.0,False,True,155.8,90.6,2025-02-21
+HR-00854,46-60,46,72.7,Male,South,Non-Smoker,Weekly,24.95,142.2,False,False,230.4,83.9,2025-01-17
+HR-00855,46-60,50,56.1,Male,East,Non-Smoker,Weekly,16.34,136.8,False,False,231.9,66.2,2024-09-07
+HR-00856,46-60,46,59.4,Female,North,Smoker,Rarely,22.47,110.6,False,False,220.8,79.6,2024-04-07
+HR-00857,46-60,51,72.2,Female,South,Non-Smoker,Weekly,28.59,128.1,False,True,181.5,98.3,2024-11-08
+HR-00858,46-60,52,71.2,Male,South,Non-Smoker,Weekly,29.52,99.9,True,False,160.6,103.4,2025-10-05
+HR-00859,18-25,18,60.2,Female,West,Former Smoker,Never,20.47,119.0,False,False,148.3,66.3,2025-06-07
+HR-00860,46-60,56,62.7,Male,North,Smoker,Weekly,17.64,103.5,False,False,257.8,86.6,2025-07-04
+HR-00861,26-35,31,55.5,Male,West,Non-Smoker,Rarely,16.53,131.6,False,False,155.8,94.6,2025-06-21
+HR-00862,18-25,24,72.9,Female,South,Non-Smoker,Rarely,26.39,134.8,False,False,104.6,59.4,2025-11-03
+HR-00863,36-45,45,46.4,Male,East,Non-Smoker,Rarely,15.72,116.2,False,False,213.1,82.7,2024-06-14
+HR-00864,46-60,47,63.1,Male,East,Non-Smoker,Never,23.01,134.0,False,False,227.6,74.9,2025-06-09
+HR-00865,36-45,36,46.6,Female,South,Non-Smoker,Rarely,18.06,117.0,False,False,224.9,64.7,2024-02-20
+HR-00866,46-60,58,76.6,Male,West,Smoker,Weekly,24.81,135.9,False,True,233.8,100.7,2024-06-27
+HR-00867,26-35,26,46.1,Female,North,Smoker,Daily,19.3,101.4,False,True,217.5,71.6,2024-01-22
+HR-00868,36-45,40,69.8,Female,North,Non-Smoker,Rarely,31.48,137.0,False,True,182.5,77.2,2024-11-10
+HR-00869,36-45,37,88.7,Female,West,Non-Smoker,Rarely,38.11,110.0,False,False,120.9,126.4,2024-04-12
+HR-00870,36-45,45,90.1,Female,East,Smoker,Weekly,35.1,109.2,False,False,197.0,118.8,2024-10-09
+HR-00871,46-60,50,48.9,Female,West,Smoker,Daily,18.76,124.5,True,True,216.9,55.0,2024-04-08
+HR-00872,26-35,31,71.9,Other,South,Former Smoker,Weekly,29.38,121.2,False,True,171.4,67.9,2024-01-27
+HR-00873,46-60,57,59.6,Male,North,Non-Smoker,Weekly,23.15,135.0,False,False,187.0,104.3,2024-12-14
+HR-00874,46-60,47,55.9,Male,North,Smoker,Rarely,19.05,116.6,False,False,170.6,82.1,2024-10-26
+HR-00875,18-25,18,65.4,Female,South,Non-Smoker,Daily,22.73,139.4,False,False,138.7,107.6,2024-10-31
+HR-00876,18-25,18,81.5,Female,North,Non-Smoker,Rarely,31.49,121.8,False,False,218.2,101.7,2024-09-09
+HR-00877,46-60,46,77.3,Male,West,Former Smoker,Rarely,25.07,130.9,False,True,237.4,98.0,2024-10-25
+HR-00878,36-45,43,66.2,Female,North,Non-Smoker,Never,24.78,129.1,False,False,182.9,74.3,2024-01-03
+HR-00879,36-45,44,78.3,Male,West,Non-Smoker,Daily,22.64,138.8,False,False,191.5,98.1,2024-12-14
+HR-00880,46-60,46,48.2,Female,North,Non-Smoker,Never,18.51,131.8,False,True,157.4,64.3,2025-09-10
+HR-00881,46-60,49,61.4,Male,North,Non-Smoker,Rarely,20.58,132.4,False,True,204.8,111.3,2024-04-11
+HR-00882,46-60,60,61.9,Male,South,Non-Smoker,Rarely,19.11,140.1,False,True,243.3,98.0,2024-04-15
+HR-00883,26-35,29,69.0,Male,North,Smoker,Daily,25.44,97.3,False,True,143.0,74.2,2025-07-23
+HR-00884,26-35,28,65.5,Male,South,Non-Smoker,Weekly,22.03,95.4,False,True,186.2,98.0,2024-12-31
+HR-00885,26-35,30,66.5,Male,South,Non-Smoker,Rarely,22.79,118.9,False,False,189.6,123.8,2024-07-06
+HR-00886,46-60,50,68.5,Male,East,Former Smoker,Weekly,22.88,125.8,False,True,202.3,88.1,2025-07-26
+HR-00887,60+,65,72.7,Male,East,Non-Smoker,Weekly,22.44,142.0,False,True,243.2,105.2,2024-08-25
+HR-00888,36-45,40,75.9,Male,North,Former Smoker,Weekly,23.98,125.1,False,False,238.0,82.6,2025-03-17
+HR-00889,18-25,18,68.6,Male,North,Non-Smoker,Weekly,24.07,123.2,False,True,160.2,84.9,2025-02-09
+HR-00890,18-25,20,63.6,Male,North,Non-Smoker,Daily,20.77,98.4,False,False,186.8,55.0,2024-05-03
+HR-00891,26-35,34,73.5,Male,North,Non-Smoker,Weekly,21.61,120.8,False,True,179.5,85.7,2025-07-05
+HR-00892,36-45,38,79.1,Male,North,Smoker,Weekly,27.96,108.7,False,False,174.0,94.3,2025-03-27
+HR-00893,36-45,40,67.7,Male,South,Non-Smoker,Never,22.11,128.8,False,False,188.6,118.6,2024-06-01
+HR-00894,46-60,47,74.5,Male,East,Former Smoker,Never,25.0,103.9,False,False,204.4,62.6,2025-07-07
+HR-00895,36-45,41,83.5,Male,South,Non-Smoker,Weekly,27.71,131.8,False,False,187.7,89.4,2025-03-28
+HR-00896,60+,62,58.8,Female,South,Non-Smoker,Daily,22.95,114.4,False,True,170.6,117.4,2025-09-15
+HR-00897,36-45,36,90.6,Other,South,Non-Smoker,Weekly,40.93,127.4,False,False,165.4,102.5,2025-08-21
+HR-00898,26-35,33,52.5,Female,East,Non-Smoker,Weekly,21.05,131.9,False,False,163.7,81.9,2024-08-20
+HR-00899,46-60,53,71.8,Female,South,Non-Smoker,Never,35.31,139.4,False,True,165.9,91.6,2025-11-14
+HR-00900,18-25,23,56.0,Female,North,Non-Smoker,Weekly,20.89,94.6,False,False,178.7,65.8,2024-01-25
+HR-00901,46-60,52,97.1,Male,South,Non-Smoker,Daily,33.75,126.5,False,True,200.5,72.8,2024-08-31
+HR-00902,46-60,48,64.3,Female,North,Smoker,Daily,26.56,110.0,False,True,225.6,84.4,2025-03-19
+HR-00903,36-45,44,63.9,Female,South,Non-Smoker,Weekly,25.36,105.2,False,False,159.6,75.8,2025-01-25
+HR-00904,60+,70,68.6,Female,West,Non-Smoker,Rarely,24.15,139.0,True,True,184.3,101.2,2024-06-13
+HR-00905,36-45,37,70.2,Female,South,Non-Smoker,Rarely,31.3,134.8,False,False,222.6,83.4,2024-05-25
+HR-00906,60+,77,69.9,Male,North,Non-Smoker,Rarely,23.63,145.9,False,True,200.4,92.6,2025-07-24
+HR-00907,36-45,43,68.2,Female,East,Non-Smoker,Weekly,26.49,135.3,False,False,183.8,85.8,2025-10-01
+HR-00908,26-35,27,40.0,Female,North,Non-Smoker,Never,16.28,114.9,False,False,167.6,77.2,2025-05-11
+HR-00909,46-60,47,70.9,Male,North,Non-Smoker,Weekly,21.81,123.0,False,False,217.3,80.8,2025-01-22
+HR-00910,26-35,30,68.4,Female,North,Former Smoker,Rarely,29.17,109.5,False,False,207.3,74.4,2025-07-18
+HR-00911,26-35,35,86.3,Male,West,Non-Smoker,Never,25.37,117.7,False,False,208.9,91.4,2024-06-24
+HR-00912,46-60,52,86.5,Other,West,Non-Smoker,Weekly,33.41,117.8,False,True,189.5,121.6,2025-12-07
+HR-00913,46-60,54,73.8,Female,East,Former Smoker,Never,26.84,121.3,False,False,165.7,99.4,2024-04-01
+HR-00914,36-45,37,78.8,Male,East,Non-Smoker,Weekly,24.52,125.0,False,True,233.0,79.3,2025-03-02
+HR-00915,60+,61,58.7,Female,East,Non-Smoker,Rarely,21.97,131.0,False,False,218.6,92.1,2024-09-05
+HR-00916,60+,63,81.4,Male,East,Former Smoker,Daily,27.53,176.2,False,True,183.2,65.7,2025-10-22
+HR-00917,60+,68,65.9,Female,East,Former Smoker,Weekly,24.07,119.1,False,False,239.1,96.1,2024-06-27
+HR-00918,46-60,54,56.9,Female,West,Smoker,Weekly,22.3,128.1,False,False,187.1,85.6,2025-04-13
+HR-00919,60+,66,70.3,Female,East,Non-Smoker,Daily,27.17,119.0,False,True,237.4,85.3,2024-04-24
+HR-00920,18-25,18,83.6,Female,North,Non-Smoker,Daily,29.14,113.3,False,False,208.1,76.0,2024-05-12
+HR-00921,36-45,41,71.7,Male,South,Former Smoker,Weekly,23.66,120.5,True,False,155.8,83.0,2024-10-30
+HR-00922,26-35,33,86.5,Male,West,Former Smoker,Rarely,26.69,134.3,False,False,192.7,107.6,2025-08-06
+HR-00923,46-60,48,61.4,Male,South,Non-Smoker,Weekly,20.44,120.4,False,True,208.1,107.2,2024-07-22
+HR-00924,36-45,37,81.6,Male,North,Non-Smoker,Weekly,23.42,120.7,False,False,252.3,72.7,2025-05-21
+HR-00925,36-45,44,67.1,Male,West,Non-Smoker,Never,22.43,120.0,False,False,162.8,80.7,2025-02-21
+HR-00926,60+,74,81.2,Male,East,Non-Smoker,Never,27.33,122.7,False,True,243.2,95.3,2025-12-14
+HR-00927,36-45,43,72.4,Male,East,Smoker,Daily,24.23,117.7,False,False,195.4,104.9,2024-08-07
+HR-00928,46-60,52,78.8,Male,South,Non-Smoker,Weekly,29.01,127.6,False,True,154.0,101.3,2024-06-26
+HR-00929,36-45,43,72.8,Female,North,Non-Smoker,Rarely,29.6,130.1,False,False,179.6,98.4,2025-10-20
+HR-00930,46-60,47,61.4,Male,South,Non-Smoker,Rarely,21.16,133.4,False,True,185.6,98.2,2024-08-31
+HR-00931,46-60,46,80.7,Female,South,Non-Smoker,Weekly,33.17,129.3,False,False,155.3,91.3,2024-06-05
+HR-00932,46-60,53,91.7,Male,West,Non-Smoker,Rarely,30.38,130.5,False,False,198.2,123.8,2025-08-22
+HR-00933,60+,63,65.2,Male,South,Non-Smoker,Daily,22.38,111.2,False,False,222.8,95.2,2025-08-16
+HR-00934,60+,71,51.1,Female,North,Non-Smoker,Weekly,21.49,143.5,True,False,207.8,82.1,2024-02-15
+HR-00935,46-60,51,76.7,Male,South,Former Smoker,Rarely,22.45,119.5,False,False,173.0,87.8,2025-09-16
+HR-00936,46-60,55,67.2,Male,West,Non-Smoker,Rarely,20.12,138.7,False,True,186.6,111.4,2025-04-07
+HR-00937,26-35,29,66.5,Female,South,Non-Smoker,Rarely,24.89,137.8,False,True,173.7,80.4,2024-07-22
+HR-00938,36-45,45,76.7,Male,South,Non-Smoker,Daily,26.37,125.8,False,True,190.3,110.1,2025-01-25
+HR-00939,46-60,60,66.3,Male,East,Non-Smoker,Daily,19.03,117.2,False,False,225.1,80.1,2024-06-23
+HR-00940,46-60,59,68.5,Female,East,Non-Smoker,Daily,26.07,133.7,False,False,201.0,84.9,2024-05-03
+HR-00941,46-60,49,69.3,Male,South,Non-Smoker,Weekly,23.38,132.8,False,False,147.6,103.3,2024-04-06
+HR-00942,46-60,59,89.3,Female,West,Non-Smoker,Daily,37.53,136.1,False,True,177.6,95.1,2024-04-30
+HR-00943,46-60,53,71.3,Male,East,Non-Smoker,Weekly,21.76,121.7,False,False,194.1,105.5,2025-03-01
+HR-00944,60+,64,57.5,Female,North,Smoker,Weekly,25.15,142.8,False,False,240.1,104.4,2025-08-14
+HR-00945,46-60,50,56.2,Female,South,Non-Smoker,Rarely,22.05,134.4,False,False,223.8,76.1,2024-12-21
+HR-00946,36-45,41,71.2,Female,West,Non-Smoker,Weekly,26.35,122.0,False,True,231.3,91.6,2024-01-12
+HR-00947,46-60,51,57.2,Female,South,Non-Smoker,Daily,19.26,105.3,False,True,191.8,79.0,2024-11-08
+HR-00948,18-25,18,48.0,Male,East,Non-Smoker,Rarely,15.84,117.0,False,False,188.1,80.8,2025-06-29
+HR-00949,46-60,52,78.5,Female,East,Non-Smoker,Daily,31.63,124.1,False,False,148.1,133.7,2025-09-01
+HR-00950,18-25,18,80.0,Male,East,Non-Smoker,Never,28.64,120.9,False,False,178.7,82.0,2025-06-18
+HR-00951,18-25,20,62.6,Female,West,Non-Smoker,Daily,23.14,117.9,False,False,137.9,92.2,2024-09-26
+HR-00952,46-60,53,74.5,Female,North,Non-Smoker,Weekly,28.76,108.3,True,False,187.7,99.3,2025-04-19
+HR-00953,46-60,53,78.2,Male,East,Former Smoker,Never,26.52,132.7,False,False,274.3,97.0,2024-02-19
+HR-00954,26-35,29,75.3,Female,East,Former Smoker,Rarely,30.79,130.6,False,True,182.3,91.0,2024-10-25
+HR-00955,26-35,35,76.1,Male,North,Former Smoker,Rarely,25.02,131.5,False,False,153.6,75.0,2025-01-26
+HR-00956,60+,67,41.4,Female,East,Non-Smoker,Rarely,15.17,132.8,False,True,210.0,94.5,2024-01-21
+HR-00957,36-45,39,66.4,Female,North,Non-Smoker,Daily,26.2,99.9,False,False,165.9,87.1,2024-01-11
+HR-00958,60+,80,80.4,Male,South,Non-Smoker,Rarely,24.3,158.4,False,True,180.1,86.9,2025-08-08
+HR-00959,46-60,46,70.2,Female,South,Non-Smoker,Never,26.41,134.0,False,True,243.8,111.6,2024-06-09
+HR-00960,46-60,52,76.3,Female,North,Non-Smoker,Never,27.18,115.9,False,False,218.7,98.6,2024-04-01
+HR-00961,60+,70,82.0,Male,West,Non-Smoker,Weekly,26.29,128.4,False,False,210.2,97.5,2025-03-08
+HR-00962,46-60,48,71.3,Female,North,Non-Smoker,Weekly,26.32,132.4,False,True,175.2,117.6,2024-07-23
+HR-00963,26-35,31,86.4,Male,South,Non-Smoker,Rarely,27.35,131.7,False,False,166.4,59.6,2025-12-15
+HR-00964,36-45,44,83.4,Female,West,Non-Smoker,Weekly,33.59,125.4,False,True,226.8,122.9,2025-11-22
+HR-00965,36-45,45,68.6,Male,West,Smoker,Weekly,22.88,137.0,False,True,204.8,75.4,2025-08-24
+HR-00966,26-35,26,65.3,Female,North,Non-Smoker,Daily,23.59,95.4,False,False,100.0,89.0,2024-08-08
+HR-00967,36-45,42,40.0,Female,South,Former Smoker,Daily,16.68,108.1,False,False,250.1,72.9,2025-10-01
+HR-00968,26-35,35,64.9,Male,East,Non-Smoker,Weekly,18.85,93.0,False,False,182.9,67.4,2024-07-05
+HR-00969,46-60,60,55.6,Male,West,Non-Smoker,Daily,16.99,117.7,False,True,203.6,111.0,2024-06-23
+HR-00970,46-60,47,72.9,Female,West,Non-Smoker,Daily,29.21,150.2,False,False,216.0,129.1,2025-12-11
+HR-00971,36-45,42,71.5,Female,East,Non-Smoker,Daily,25.11,153.0,False,True,195.3,88.0,2025-05-07
+HR-00972,36-45,44,83.2,Male,North,Non-Smoker,Never,22.58,128.7,False,False,204.5,95.4,2024-03-03
+HR-00973,46-60,49,87.2,Male,West,Non-Smoker,Daily,27.42,122.2,False,False,175.0,97.3,2025-10-09
+HR-00974,46-60,55,70.9,Male,North,Non-Smoker,Daily,25.75,129.2,False,True,156.3,125.8,2024-04-27
+HR-00975,26-35,31,95.7,Other,North,Non-Smoker,Weekly,37.73,134.7,False,False,183.0,65.8,2025-05-12
+HR-00976,26-35,30,71.0,Male,East,Non-Smoker,Weekly,26.06,101.4,False,False,214.6,95.6,2024-11-15
+HR-00977,60+,63,61.4,Female,East,Former Smoker,Never,22.5,126.2,True,True,177.8,83.0,2024-01-13
+HR-00978,36-45,40,67.7,Male,North,Non-Smoker,Never,24.17,143.5,False,True,160.6,55.0,2025-07-29
+HR-00979,18-25,25,63.1,Female,North,Non-Smoker,Weekly,24.5,105.2,False,False,205.4,79.9,2025-05-16
+HR-00980,46-60,53,78.1,Male,East,Non-Smoker,Weekly,27.66,122.5,False,True,176.6,129.2,2025-10-07
+HR-00981,46-60,53,59.6,Male,South,Non-Smoker,Weekly,20.58,128.5,False,True,178.0,79.2,2025-03-22
+HR-00982,18-25,23,63.8,Female,East,Non-Smoker,Daily,24.74,121.7,False,True,159.5,99.1,2025-07-05
+HR-00983,46-60,49,68.5,Female,South,Non-Smoker,Weekly,29.22,123.3,False,False,185.0,118.6,2025-10-23
+HR-00984,46-60,57,66.1,Male,East,Smoker,Daily,22.84,132.3,False,False,160.0,93.7,2025-12-13
+HR-00985,46-60,52,80.6,Male,South,Non-Smoker,Daily,29.25,140.6,False,True,173.7,101.2,2025-02-13
+HR-00986,46-60,55,78.9,Male,South,Non-Smoker,Rarely,30.48,160.2,False,False,197.2,72.1,2024-01-13
+HR-00987,18-25,25,81.6,Male,South,Non-Smoker,Daily,29.88,120.1,False,False,177.5,79.5,2024-09-09
+HR-00988,46-60,51,66.7,Male,East,Former Smoker,Daily,21.85,127.7,False,False,220.6,106.5,2025-03-28
+HR-00989,36-45,41,84.0,Female,East,Smoker,Weekly,33.46,150.3,False,False,245.2,101.3,2024-03-21
+HR-00990,36-45,39,52.9,Male,East,Former Smoker,Weekly,18.29,114.1,False,True,222.7,90.0,2024-03-25
+HR-00991,46-60,59,55.0,Female,East,Smoker,Daily,19.37,113.0,False,True,231.0,93.1,2024-10-15
+HR-00992,60+,68,58.2,Male,North,Smoker,Daily,20.38,137.8,False,False,207.0,131.9,2025-10-26
+HR-00993,60+,73,73.5,Male,West,Non-Smoker,Weekly,24.74,153.1,False,True,185.0,93.4,2024-08-22
+HR-00994,60+,66,86.9,Female,East,Former Smoker,Weekly,33.29,145.5,False,True,198.4,134.8,2025-11-13
+HR-00995,36-45,44,62.7,Male,East,Non-Smoker,Rarely,19.14,122.5,False,True,200.0,88.4,2025-08-09
+HR-00996,46-60,51,70.0,Female,West,Non-Smoker,Never,28.43,113.0,False,False,211.2,126.8,2024-08-09
+HR-00997,46-60,58,69.0,Male,West,Smoker,Weekly,26.39,132.9,False,False,222.1,77.1,2024-06-17
+HR-00998,46-60,48,77.2,Female,East,Non-Smoker,Weekly,31.58,148.4,False,False,182.8,103.5,2025-08-27
+HR-00999,46-60,48,64.6,Female,West,Non-Smoker,Rarely,26.3,113.4,False,True,208.2,88.1,2025-07-05
+HR-01000,46-60,58,65.2,Female,South,Non-Smoker,Rarely,26.57,130.6,False,False,228.0,100.5,2025-04-05
+HR-01001,36-45,45,53.9,Male,East,Non-Smoker,Weekly,17.0,118.0,False,False,208.9,104.9,2025-12-15
+HR-01002,26-35,35,61.9,Male,South,Former Smoker,Daily,18.59,110.7,False,False,176.9,89.3,2024-03-14
+HR-01003,36-45,40,83.5,Male,East,Non-Smoker,Weekly,27.42,129.9,False,True,157.7,114.3,2024-10-08
+HR-01004,46-60,56,72.4,Female,North,Smoker,Rarely,27.22,139.1,False,False,179.4,86.8,2025-03-16
+HR-01005,46-60,46,61.2,Male,West,Non-Smoker,Daily,17.64,129.4,False,False,165.8,71.1,2024-02-22
+HR-01006,46-60,51,85.6,Male,North,Smoker,Weekly,24.3,116.9,False,False,207.3,93.9,2025-12-13
+HR-01007,46-60,56,64.3,Male,East,Non-Smoker,Weekly,21.34,108.7,False,False,206.0,91.4,2025-02-21
+HR-01008,36-45,40,86.4,Male,North,Former Smoker,Weekly,29.81,131.4,False,True,141.4,92.9,2024-08-12
+HR-01009,46-60,57,88.3,Male,North,Non-Smoker,Weekly,31.44,129.5,False,False,177.9,86.6,2024-06-23
+HR-01010,46-60,52,71.5,Male,West,Non-Smoker,Rarely,21.87,152.6,False,False,195.6,111.7,2024-01-01
+HR-01011,26-35,27,49.9,Male,West,Non-Smoker,Weekly,18.45,140.8,False,True,147.4,74.1,2025-03-08
+HR-01012,60+,68,100.2,Female,North,Non-Smoker,Weekly,36.98,169.6,False,True,211.3,136.3,2025-12-14
+HR-01013,36-45,38,73.8,Male,North,Non-Smoker,Daily,24.18,111.8,False,True,171.1,89.8,2024-01-27
+HR-01014,18-25,21,63.2,Male,West,Smoker,Rarely,21.76,123.0,False,False,160.4,93.0,2024-10-29
+HR-01015,26-35,30,79.7,Female,West,Former Smoker,Weekly,31.78,136.2,False,False,176.0,104.7,2025-04-28
+HR-01016,26-35,31,76.7,Female,North,Smoker,Daily,25.81,131.9,True,True,198.1,75.2,2024-11-10
+HR-01017,46-60,47,86.0,Male,East,Non-Smoker,Weekly,28.68,125.7,False,True,161.8,103.3,2025-04-20
+HR-01018,36-45,42,61.7,Female,South,Non-Smoker,Rarely,22.67,141.5,False,True,175.5,122.0,2025-06-04
+HR-01019,36-45,41,73.3,Female,East,Smoker,Rarely,26.56,126.6,False,True,206.7,97.3,2025-12-05
+HR-01020,46-60,55,62.0,Female,South,Former Smoker,Never,20.46,130.8,False,True,169.4,106.1,2025-03-17
+HR-01021,46-60,51,78.7,Female,North,Non-Smoker,Rarely,30.83,113.2,False,True,141.7,112.3,2025-06-02
+HR-01022,46-60,51,70.4,Female,South,Former Smoker,Weekly,28.42,140.2,False,False,145.1,103.2,2024-08-08
+HR-01023,46-60,52,74.2,Male,East,Non-Smoker,Weekly,25.01,127.0,False,False,177.1,97.8,2024-04-20
+HR-01024,46-60,55,69.4,Male,West,Smoker,Weekly,26.62,138.6,False,True,165.8,106.6,2024-03-13
+HR-01025,18-25,18,63.7,Female,North,Former Smoker,Rarely,23.43,118.3,False,False,157.0,95.8,2024-03-20
+HR-01026,36-45,41,59.1,Other,West,Smoker,Rarely,21.66,126.3,False,True,240.3,64.9,2025-08-26
+HR-01027,18-25,18,76.2,Male,East,Non-Smoker,Daily,24.43,115.2,False,False,128.1,88.1,2024-01-30
+HR-01028,46-60,47,93.1,Male,West,Non-Smoker,Never,34.43,143.7,False,False,177.6,99.9,2024-12-18
+HR-01029,46-60,46,63.4,Female,West,Non-Smoker,Weekly,27.14,126.5,False,False,244.6,88.4,2025-03-23
+HR-01030,60+,62,78.7,Male,North,Smoker,Daily,25.93,116.2,False,True,218.7,120.7,2025-05-05
+HR-01031,60+,64,77.5,Female,North,Non-Smoker,Weekly,32.17,146.8,False,True,186.3,93.3,2024-02-18
+HR-01032,46-60,49,75.6,Female,West,Smoker,Never,29.81,121.3,False,True,194.5,75.1,2025-09-20
+HR-01033,36-45,38,55.8,Female,North,Former Smoker,Never,22.04,105.7,False,False,191.7,100.9,2024-11-15
+HR-01034,46-60,53,55.3,Female,North,Non-Smoker,Weekly,22.2,116.0,False,False,236.9,67.9,2024-01-13
+HR-01035,36-45,38,64.8,Female,South,Non-Smoker,Never,27.95,129.8,False,True,164.8,60.8,2024-04-06
+HR-01036,46-60,46,49.5,Female,West,Smoker,Never,16.49,121.9,False,False,175.7,99.4,2025-09-19
+HR-01037,60+,61,88.8,Female,West,Non-Smoker,Rarely,32.99,110.8,False,False,156.0,108.4,2025-11-19
+HR-01038,36-45,38,73.6,Female,East,Non-Smoker,Rarely,28.59,121.5,False,False,182.6,102.3,2025-07-02
+HR-01039,46-60,58,71.2,Female,North,Non-Smoker,Weekly,25.44,148.4,False,True,153.3,89.4,2024-08-31
+HR-01040,46-60,56,45.0,Male,South,Non-Smoker,Rarely,14.86,120.6,False,False,178.4,61.7,2025-11-22
+HR-01041,26-35,32,46.6,Female,East,Smoker,Rarely,17.32,115.6,False,True,162.4,60.4,2024-07-20
+HR-01042,60+,61,71.9,Male,North,Non-Smoker,Rarely,25.39,147.9,False,True,224.7,93.1,2024-06-19
+HR-01043,46-60,56,95.0,Female,East,Non-Smoker,Daily,35.77,148.3,False,True,177.2,85.5,2025-07-12
+HR-01044,46-60,48,62.0,Female,North,Non-Smoker,Rarely,22.3,140.5,False,True,197.3,95.8,2024-08-23
+HR-01045,26-35,35,84.2,Male,South,Non-Smoker,Never,24.62,87.0,False,True,132.8,81.3,2025-01-14
+HR-01046,26-35,33,62.8,Male,North,Non-Smoker,Weekly,21.06,142.8,False,True,180.1,88.0,2025-04-27
+HR-01047,36-45,38,74.8,Male,East,Smoker,Never,23.18,131.8,False,True,158.0,91.2,2024-05-01
+HR-01048,46-60,54,85.7,Female,West,Non-Smoker,Weekly,28.72,165.3,False,True,178.2,105.7,2025-11-06
+HR-01049,26-35,32,64.3,Male,North,Non-Smoker,Weekly,19.4,108.7,False,False,237.7,91.3,2024-05-01
+HR-01050,46-60,53,62.7,Male,West,Former Smoker,Daily,22.18,106.3,False,True,215.6,86.1,2025-12-25
+HR-01051,26-35,27,84.9,Female,East,Non-Smoker,Rarely,31.21,123.4,False,True,169.0,96.8,2024-07-21
+HR-01052,36-45,43,70.3,Female,West,Non-Smoker,Weekly,28.26,124.8,False,True,272.5,99.4,2024-10-31
+HR-01053,46-60,48,83.5,Male,West,Non-Smoker,Weekly,28.15,138.9,False,True,160.6,55.5,2024-07-03
+HR-01054,60+,83,66.3,Male,North,Non-Smoker,Rarely,21.85,155.7,False,False,241.6,111.6,2025-01-28
+HR-01055,18-25,25,84.5,Female,East,Non-Smoker,Weekly,33.6,122.6,False,False,128.3,98.1,2024-01-01
+HR-01056,60+,68,76.0,Female,East,Smoker,Weekly,33.0,138.4,False,True,204.4,117.4,2024-05-04
+HR-01057,46-60,48,80.6,Female,North,Smoker,Never,32.51,139.6,False,True,160.5,79.5,2025-01-14
+HR-01058,46-60,52,72.4,Male,South,Non-Smoker,Rarely,25.98,127.6,False,False,196.0,90.3,2025-05-21
+HR-01059,46-60,48,64.3,Male,West,Non-Smoker,Rarely,22.94,123.2,False,False,187.8,72.7,2025-12-03
+HR-01060,46-60,53,70.9,Male,East,Non-Smoker,Rarely,20.67,141.9,False,False,180.8,103.1,2025-09-03
+HR-01061,36-45,44,69.6,Female,South,Non-Smoker,Never,33.64,148.2,False,True,214.2,77.4,2025-11-03
+HR-01062,60+,68,84.3,Male,South,Smoker,Weekly,23.63,150.4,False,False,195.3,82.2,2025-08-06
+HR-01063,36-45,39,66.8,Male,West,Smoker,Weekly,22.9,121.6,False,True,201.5,97.6,2025-07-20
+HR-01064,60+,63,54.2,Female,South,Former Smoker,Daily,19.87,104.4,False,False,218.9,81.9,2024-09-09
+HR-01065,36-45,36,48.8,Female,North,Non-Smoker,Weekly,18.6,118.2,False,False,136.9,67.4,2025-10-22
+HR-01066,36-45,45,49.3,Female,East,Smoker,Rarely,19.09,114.3,False,False,175.3,101.8,2025-12-04
+HR-01067,26-35,30,75.6,Male,West,Non-Smoker,Rarely,28.96,121.6,False,True,176.0,108.3,2025-01-09
+HR-01068,46-60,53,57.1,Male,North,Non-Smoker,Weekly,17.87,118.2,False,False,207.1,99.7,2024-03-28
+HR-01069,60+,68,76.4,Male,South,Former Smoker,Daily,24.58,136.6,True,False,239.0,113.4,2024-02-01
+HR-01070,36-45,45,71.6,Male,South,Non-Smoker,Rarely,23.77,113.3,False,False,178.2,87.3,2024-12-26
+HR-01071,36-45,43,74.0,Female,North,Smoker,Never,25.72,110.4,False,False,186.1,89.2,2025-04-08
+HR-01072,26-35,29,73.3,Male,East,Smoker,Weekly,26.07,137.2,False,False,161.4,77.9,2025-02-08
+HR-01073,36-45,43,71.7,Female,South,Former Smoker,Weekly,25.8,114.4,False,True,192.2,95.6,2025-10-16
+HR-01074,18-25,22,40.0,Female,North,Non-Smoker,Weekly,17.9,113.9,False,False,161.0,69.2,2025-01-26
+HR-01075,26-35,32,64.6,Other,South,Non-Smoker,Weekly,22.39,133.0,False,False,168.1,78.5,2025-04-27
+HR-01076,46-60,49,75.6,Male,West,Smoker,Weekly,21.27,139.0,False,False,196.2,100.0,2025-07-07
+HR-01077,60+,66,92.2,Male,West,Smoker,Weekly,27.12,147.8,False,True,225.3,121.2,2025-10-15
+HR-01078,60+,85,95.0,Male,East,Non-Smoker,Rarely,35.57,154.0,False,True,194.5,122.4,2025-03-21
+HR-01079,36-45,37,52.7,Male,South,Smoker,Weekly,18.18,129.7,False,True,169.4,113.5,2025-02-10
+HR-01080,60+,68,68.6,Male,West,Non-Smoker,Weekly,21.9,153.3,False,True,211.3,84.2,2024-02-26
+HR-01081,46-60,50,51.8,Male,North,Non-Smoker,Daily,17.21,130.8,False,True,102.8,55.0,2025-04-13
+HR-01082,36-45,44,93.1,Female,East,Former Smoker,Never,32.21,107.1,True,False,166.7,112.0,2024-05-11
+HR-01083,46-60,52,83.0,Female,East,Non-Smoker,Weekly,31.3,127.0,False,True,156.6,88.1,2024-09-26
+HR-01084,46-60,47,74.4,Female,East,Non-Smoker,Weekly,29.43,139.8,False,False,219.2,93.1,2025-01-23
+HR-01085,46-60,48,72.4,Male,North,Former Smoker,Daily,20.6,118.1,False,False,173.9,58.7,2024-03-01
+HR-01086,36-45,40,86.0,Male,East,Smoker,Rarely,28.98,148.6,False,False,177.3,79.9,2025-05-22
+HR-01087,18-25,25,87.1,Male,East,Former Smoker,Never,26.26,118.9,False,False,169.9,62.3,2024-07-23
+HR-01088,18-25,23,81.3,Male,West,Non-Smoker,Daily,29.8,122.0,False,False,153.3,83.6,2025-01-10
+HR-01089,46-60,56,76.8,Male,North,Former Smoker,Daily,27.6,148.1,False,False,180.1,91.9,2024-09-12
+HR-01090,36-45,42,65.4,Other,East,Non-Smoker,Daily,23.06,122.7,False,False,185.0,91.1,2024-09-16
+HR-01091,36-45,37,78.2,Male,West,Non-Smoker,Rarely,23.73,125.7,False,True,167.2,109.9,2024-10-14
+HR-01092,46-60,46,84.9,Male,South,Non-Smoker,Never,30.34,142.5,False,True,172.9,110.0,2024-02-07
+HR-01093,46-60,58,69.3,Female,East,Smoker,Weekly,24.56,113.5,False,True,176.4,68.4,2024-05-22
+HR-01094,46-60,49,66.3,Female,North,Former Smoker,Weekly,25.27,125.6,False,True,154.5,104.4,2025-07-27
+HR-01095,36-45,36,82.5,Female,East,Smoker,Rarely,32.97,138.8,False,False,192.1,100.1,2024-03-29
+HR-01096,60+,64,92.2,Male,East,Smoker,Rarely,28.52,138.2,False,False,217.2,100.3,2024-12-28
+HR-01097,60+,70,64.0,Female,North,Non-Smoker,Weekly,24.75,156.9,False,True,160.5,99.4,2024-04-12
+HR-01098,46-60,53,67.8,Male,North,Non-Smoker,Daily,22.85,109.1,False,True,210.7,96.2,2025-01-28
+HR-01099,60+,61,76.1,Male,East,Non-Smoker,Weekly,27.6,113.6,False,False,216.0,88.3,2025-04-14
+HR-01100,60+,65,78.2,Female,North,Non-Smoker,Rarely,29.86,148.5,False,True,224.5,100.5,2024-12-08
+HR-01101,60+,63,65.9,Female,South,Non-Smoker,Rarely,25.28,146.4,True,False,204.3,118.4,2025-07-17
+HR-01102,46-60,55,93.8,Male,North,Former Smoker,Rarely,30.8,132.3,False,False,208.6,89.7,2024-07-12
+HR-01103,46-60,55,76.3,Female,West,Smoker,Rarely,26.31,137.6,False,False,263.9,79.4,2025-02-11
+HR-01104,46-60,54,77.5,Male,East,Smoker,Weekly,26.24,141.6,False,False,193.7,95.5,2024-07-20
+HR-01105,26-35,30,89.3,Male,West,Non-Smoker,Weekly,33.69,115.3,False,True,145.2,78.0,2025-01-06
+HR-01106,46-60,57,66.1,Male,North,Non-Smoker,Daily,23.71,122.6,False,False,149.1,65.5,2024-02-16
+HR-01107,26-35,26,71.7,Female,North,Non-Smoker,Never,24.42,121.6,False,False,221.1,80.4,2024-07-15
+HR-01108,26-35,34,53.6,Male,East,Non-Smoker,Rarely,17.92,130.7,False,True,226.6,106.4,2025-05-31
+HR-01109,60+,66,70.5,Female,East,Non-Smoker,Weekly,27.45,122.5,False,False,172.0,100.8,2025-07-21
+HR-01110,46-60,59,53.8,Male,West,Non-Smoker,Daily,17.91,126.9,True,False,173.0,92.3,2024-07-17
+HR-01111,60+,68,81.7,Female,West,Non-Smoker,Rarely,29.22,136.3,False,True,190.1,67.7,2024-07-07
+HR-01112,36-45,42,74.7,Female,West,Smoker,Rarely,29.12,133.9,False,False,228.6,103.4,2024-08-05
+HR-01113,26-35,29,64.8,Male,North,Non-Smoker,Rarely,26.85,121.6,False,True,137.8,91.3,2024-07-22
+HR-01114,36-45,42,68.4,Male,South,Non-Smoker,Weekly,22.24,117.6,False,False,127.2,77.4,2025-12-26
+HR-01115,46-60,48,84.5,Male,West,Non-Smoker,Never,28.02,146.6,True,False,246.9,99.7,2025-04-20
+HR-01116,46-60,47,56.6,Female,East,Non-Smoker,Rarely,21.56,119.4,False,False,194.3,92.4,2024-10-08
+HR-01117,60+,63,74.6,Male,West,Non-Smoker,Rarely,22.84,130.0,False,False,208.7,77.7,2024-12-03
+HR-01118,36-45,41,77.9,Female,East,Non-Smoker,Rarely,34.54,110.3,False,False,175.9,107.0,2025-01-07
+HR-01119,46-60,51,54.3,Male,North,Non-Smoker,Never,16.28,115.9,True,True,201.2,105.5,2025-02-07
+HR-01120,26-35,31,81.5,Female,South,Non-Smoker,Never,31.9,132.1,False,False,132.8,91.7,2024-10-09
+HR-01121,46-60,53,50.9,Male,West,Former Smoker,Rarely,18.1,131.2,False,False,165.9,73.0,2025-12-12
+HR-01122,46-60,46,68.7,Female,East,Non-Smoker,Weekly,30.91,138.9,False,True,187.8,96.0,2024-07-30
+HR-01123,26-35,35,54.8,Other,North,Non-Smoker,Weekly,21.6,128.5,False,False,114.2,100.5,2024-11-07
+HR-01124,36-45,42,86.8,Male,North,Non-Smoker,Rarely,25.43,153.6,False,False,173.8,71.3,2024-01-05
+HR-01125,36-45,43,55.9,Female,West,Non-Smoker,Rarely,19.63,113.9,False,False,172.8,96.1,2024-12-24
+HR-01126,36-45,42,49.8,Male,West,Non-Smoker,Daily,16.19,100.3,False,True,173.8,70.9,2025-09-16
+HR-01127,60+,73,75.0,Male,West,Former Smoker,Daily,23.06,124.5,False,True,187.0,103.0,2025-12-29
+HR-01128,36-45,45,70.0,Female,North,Non-Smoker,Never,25.22,118.4,False,True,156.4,83.2,2024-12-11
+HR-01129,36-45,42,56.6,Female,East,Smoker,Never,22.35,112.1,False,False,143.3,79.2,2024-04-11
+HR-01130,18-25,18,78.1,Female,West,Non-Smoker,Never,29.14,119.6,False,False,170.8,114.7,2025-06-09
+HR-01131,26-35,33,44.7,Male,East,Non-Smoker,Weekly,14.05,132.7,False,False,168.0,55.0,2025-04-12
+HR-01132,36-45,42,57.2,Male,East,Non-Smoker,Rarely,18.64,142.7,False,False,143.8,93.2,2025-11-30
+HR-01133,36-45,36,62.0,Male,South,Non-Smoker,Rarely,18.58,126.7,False,False,180.2,112.5,2025-01-03
+HR-01134,60+,67,82.3,Female,North,Non-Smoker,Weekly,33.7,169.3,False,False,190.3,119.9,2024-01-03
+HR-01135,36-45,44,85.4,Male,South,Former Smoker,Daily,28.14,124.1,False,False,170.7,72.9,2025-10-19
+HR-01136,60+,65,90.6,Male,East,Smoker,Never,26.18,115.3,False,False,148.9,78.0,2025-05-07
+HR-01137,46-60,47,68.4,Male,North,Former Smoker,Daily,19.91,139.2,False,True,204.7,75.0,2025-08-07
+HR-01138,46-60,47,41.1,Male,North,Non-Smoker,Rarely,13.59,98.1,False,False,151.0,83.9,2024-03-27
+HR-01139,36-45,45,74.7,Male,South,Smoker,Rarely,25.6,118.0,False,False,198.0,97.0,2024-11-29
+HR-01140,46-60,46,87.8,Male,West,Non-Smoker,Rarely,25.86,135.1,False,False,162.3,72.1,2024-11-30
+HR-01141,60+,72,88.0,Female,East,Non-Smoker,Weekly,44.29,148.1,True,True,190.9,106.1,2024-07-14
+HR-01142,18-25,18,72.3,Female,East,Former Smoker,Rarely,31.59,117.3,False,True,199.0,77.6,2025-09-10
+HR-01143,18-25,18,52.5,Male,East,Smoker,Weekly,17.79,96.8,False,True,193.6,73.8,2024-05-17
+HR-01144,36-45,38,62.9,Female,North,Former Smoker,Rarely,24.09,123.9,True,False,211.3,123.2,2024-02-22
+HR-01145,46-60,46,93.3,Female,South,Smoker,Weekly,33.69,145.7,False,True,206.2,86.1,2024-06-20
+HR-01146,46-60,56,54.3,Male,North,Non-Smoker,Rarely,18.94,129.0,False,False,202.5,72.9,2025-12-23
+HR-01147,46-60,53,57.2,Male,West,Smoker,Rarely,18.69,116.5,False,True,151.6,69.1,2024-03-23
+HR-01148,36-45,40,80.7,Male,West,Non-Smoker,Weekly,26.1,109.7,False,True,172.1,103.0,2025-02-28
+HR-01149,60+,61,66.7,Male,South,Former Smoker,Weekly,22.73,122.4,False,False,188.4,94.3,2024-05-13
+HR-01150,60+,61,57.7,Female,South,Smoker,Rarely,21.57,137.4,True,False,240.9,78.5,2024-10-15
+HR-01151,46-60,49,88.8,Other,South,Non-Smoker,Daily,36.27,139.8,False,True,172.7,99.4,2025-02-06
+HR-01152,46-60,60,77.3,Male,West,Non-Smoker,Weekly,23.66,122.6,False,False,201.4,82.2,2024-01-15
+HR-01153,46-60,50,66.0,Female,South,Non-Smoker,Weekly,26.56,101.7,False,False,193.8,100.7,2024-06-25
+HR-01154,36-45,38,60.4,Male,West,Non-Smoker,Never,18.79,126.6,False,False,212.1,129.6,2025-03-04
+HR-01155,46-60,56,95.9,Female,South,Non-Smoker,Rarely,38.31,127.7,False,True,187.7,119.2,2024-01-11
+HR-01156,46-60,48,70.1,Female,East,Smoker,Weekly,24.38,137.3,True,False,221.4,91.2,2024-12-27
+HR-01157,46-60,46,91.9,Male,East,Non-Smoker,Never,28.77,120.1,False,False,137.2,85.5,2025-03-16
+HR-01158,60+,68,83.5,Male,South,Smoker,Weekly,27.25,125.5,True,False,166.0,79.0,2024-06-06
+HR-01159,18-25,18,60.5,Female,West,Non-Smoker,Weekly,21.32,116.1,False,False,102.8,93.1,2024-04-28
+HR-01160,18-25,25,61.4,Other,East,Non-Smoker,Weekly,19.61,146.7,False,False,193.3,92.4,2024-12-24
+HR-01161,26-35,28,85.3,Male,West,Non-Smoker,Weekly,26.63,130.9,False,False,192.1,81.2,2025-06-08
+HR-01162,36-45,41,87.1,Male,West,Former Smoker,Weekly,28.19,129.3,False,False,206.8,115.3,2024-01-10
+HR-01163,36-45,42,47.1,Male,North,Non-Smoker,Rarely,15.36,125.6,False,False,163.3,81.9,2024-09-03
+HR-01164,18-25,23,74.0,Female,North,Non-Smoker,Daily,29.72,98.0,False,False,154.2,104.1,2025-12-30
+HR-01165,26-35,31,66.9,Female,East,Non-Smoker,Rarely,25.42,107.2,False,False,171.8,93.8,2024-09-02
+HR-01166,26-35,33,56.2,Female,South,Smoker,Weekly,23.98,89.2,False,False,228.9,84.9,2024-08-30
+HR-01167,60+,83,77.7,Female,South,Non-Smoker,Weekly,30.14,168.7,False,True,256.4,93.1,2025-06-22
+HR-01168,60+,73,57.2,Female,North,Non-Smoker,Daily,23.01,158.0,False,True,224.7,96.4,2024-12-16
+HR-01169,36-45,40,63.8,Female,South,Smoker,Weekly,25.18,130.6,False,True,202.3,105.6,2024-10-12
+HR-01170,36-45,41,59.9,Male,South,Smoker,Rarely,20.2,124.9,False,False,231.0,77.7,2025-07-26
+HR-01171,26-35,29,62.1,Female,South,Non-Smoker,Weekly,24.25,100.1,False,True,166.7,94.4,2024-01-23
+HR-01172,18-25,18,65.9,Male,East,Non-Smoker,Daily,22.97,112.1,False,False,155.8,63.9,2025-06-04
+HR-01173,36-45,44,57.7,Male,East,Non-Smoker,Weekly,19.59,147.4,False,False,180.0,99.8,2024-10-04
+HR-01174,26-35,31,87.2,Female,South,Non-Smoker,Rarely,39.3,131.1,True,False,147.7,108.7,2025-10-10
+HR-01175,36-45,45,75.9,Female,North,Smoker,Weekly,30.89,123.3,False,False,191.3,78.3,2025-06-13
+HR-01176,18-25,22,88.8,Female,East,Non-Smoker,Rarely,38.75,102.5,False,False,138.0,96.3,2025-11-18
+HR-01177,26-35,35,66.9,Male,North,Non-Smoker,Weekly,22.21,139.7,False,True,206.5,102.5,2024-04-03
+HR-01178,46-60,48,63.8,Female,South,Non-Smoker,Weekly,23.28,126.9,False,True,201.4,70.2,2024-05-18
+HR-01179,46-60,51,91.8,Male,South,Non-Smoker,Rarely,32.29,111.1,False,True,228.2,83.8,2025-10-21
+HR-01180,46-60,52,63.9,Male,North,Non-Smoker,Weekly,22.48,117.0,True,True,143.2,90.8,2024-10-11
+HR-01181,26-35,26,65.6,Male,South,Smoker,Daily,20.0,100.1,False,False,237.1,117.9,2025-08-18
+HR-01182,46-60,59,85.3,Female,South,Non-Smoker,Never,33.87,136.5,False,True,149.3,94.6,2025-05-16
+HR-01183,26-35,34,53.8,Male,West,Former Smoker,Daily,19.45,122.5,True,True,143.5,91.8,2024-12-30
+HR-01184,46-60,55,79.7,Female,West,Smoker,Weekly,28.52,127.0,False,False,185.4,103.7,2024-02-02
+HR-01185,46-60,46,77.1,Male,North,Non-Smoker,Weekly,25.23,138.1,False,False,221.5,83.1,2024-02-23
+HR-01186,18-25,25,82.8,Male,East,Non-Smoker,Weekly,32.28,124.1,False,False,177.6,96.9,2025-06-07
+HR-01187,36-45,41,80.2,Female,East,Non-Smoker,Rarely,32.23,143.6,False,False,174.8,91.3,2024-03-12
+HR-01188,46-60,51,86.3,Male,South,Non-Smoker,Daily,26.62,126.2,False,False,166.0,90.0,2024-01-04
+HR-01189,46-60,55,74.9,Female,South,Non-Smoker,Never,29.79,173.9,False,True,152.2,72.3,2024-06-09
+HR-01190,36-45,44,59.5,Female,West,Former Smoker,Rarely,21.45,117.7,False,False,215.3,88.1,2025-10-29
+HR-01191,60+,69,103.2,Male,South,Non-Smoker,Never,30.9,129.0,False,False,222.2,121.2,2025-04-02
+HR-01192,60+,61,53.6,Female,North,Non-Smoker,Rarely,20.82,118.5,False,True,232.5,93.9,2025-06-08
+HR-01193,36-45,42,57.5,Female,South,Non-Smoker,Never,27.34,124.7,False,False,193.4,112.6,2025-04-21
+HR-01194,46-60,57,78.2,Female,South,Non-Smoker,Rarely,30.6,113.2,False,False,118.1,111.9,2025-02-16
+HR-01195,60+,75,93.1,Female,South,Former Smoker,Weekly,35.2,149.5,False,True,168.9,111.2,2024-07-06
+HR-01196,60+,75,75.9,Female,North,Non-Smoker,Weekly,29.96,118.0,False,True,216.8,96.1,2024-11-09
+HR-01197,26-35,28,80.0,Female,North,Smoker,Rarely,26.32,123.1,False,False,174.8,80.6,2025-02-01
+HR-01198,26-35,32,44.5,Male,West,Smoker,Weekly,14.57,98.7,False,False,172.2,55.0,2025-12-22
+HR-01199,60+,68,66.8,Female,North,Non-Smoker,Rarely,26.73,133.1,False,False,168.3,96.7,2025-10-18
+HR-01200,26-35,30,45.7,Female,East,Non-Smoker,Daily,18.86,125.6,False,False,201.0,84.1,2025-06-21
